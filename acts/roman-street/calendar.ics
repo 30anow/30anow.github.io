@@ -9,4 +9,19 @@ X-WR-CALDESC:Roman Street's shows on 30A\, as 30A Now lists them\, kept up
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:f337fbe3-3e86-4a60-831c-2e66c1a1bca8@30anow.github.io
+DTSTAMP:20261129T161704Z
+DTSTART:20261202T220000Z
+DTEND:20261203T000000Z
+SUMMARY:Roman Street
+LOCATION:Seaside Amphitheater\, Seaside\, Santa Rosa Beach\, FL
+DESCRIPTION:Bring blankets and chairs and enjoy an afternoon of live music 
+ from local musicians in the Seaside Amphitheater!\nDecember Performances\n
+ December 2: Roman Street\nDecember 9: Max McCann\nDecember 16: Fred Domulo
+ t\nDecember 23: Max McCann\nDecember 30: Flow Tribe\n\nTimes\, the live ma
+ p and the app: https://30anow.github.io/e/f337fbe3-3e86-4a60-831c-2e66c1a1
+ bca8
+URL:https://30anow.github.io/e/f337fbe3-3e86-4a60-831c-2e66c1a1bca8?s=cal
+END:VEVENT
 END:VCALENDAR

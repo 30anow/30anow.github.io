@@ -11,18 +11,24 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:d57cb46c-8310-450d-89fa-29b4eedc0d9c@30anow.github.io
-DTSTAMP:20261129T140800Z
+DTSTAMP:20261129T161704Z
 DTSTART:20261203T150000Z
 DTEND:20261203T170000Z
 SUMMARY:Western Lake Clean-up
 LOCATION:Grayton Beach\, Santa Rosa Beach\, FL
-DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/d5
- 7cb46c-8310-450d-89fa-29b4eedc0d9c
+DESCRIPTION:Everyone is invited to help clean up Western Lake after the hur
+ ricane by walking on the shore or getting on the water Thursday\, December
+  3\, 2026 from 9-11am. Meet at Western Lake\, beach access 32b\, 288 Garfi
+ eld St\, Grayton Beach\, FL\, 32459. Clean up tools provided thanks to Hib
+ iscus Coffee and Guesthouse\, Keep Walton County Beautiful\, Choctawhatche
+ e Basin Alliance\, Gulf Therapy and Listening 30a.…\n\nTimes\, the live 
+ map and the app: https://30anow.github.io/e/d57cb46c-8310-450d-89fa-29b4ee
+ dc0d9c
 URL:https://30anow.github.io/e/d57cb46c-8310-450d-89fa-29b4eedc0d9c?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:de54c6d1-684f-4e14-8264-03dede5b8d6c@30anow.github.io
-DTSTAMP:20261129T140800Z
+DTSTAMP:20261129T161704Z
 DTSTART:20261207T150000Z
 DTEND:20261207T180000Z
 SUMMARY:Walton County Master Gardeners Plant Clinic
@@ -33,7 +39,7 @@ URL:https://30anow.github.io/e/de54c6d1-684f-4e14-8264-03dede5b8d6c?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:bba1fef6-1f1d-44f4-b144-36666fd8501f@30anow.github.io
-DTSTAMP:20261129T140800Z
+DTSTAMP:20261129T161704Z
 DTSTART:20261221T150000Z
 DTEND:20261221T180000Z
 SUMMARY:Walton County Master Gardeners Plant Clinic
