@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:aa34d804-4286-4488-a048-9e5277e99107@30anow.github.io
-DTSTAMP:20261130T164837Z
+DTSTAMP:20261130T201512Z
 DTSTART:20261201T000000Z
 DTEND:20261201T030000Z
 SUMMARY:Panthers @ Buccs
@@ -20,5 +20,152 @@ DESCRIPTION:Catch Panthers @ Buccs live from 6-9PM!\n\nTimes\, the live map
   and the app: https://30anow.github.io/e/aa34d804-4286-4488-a048-9e5277e99
  107
 URL:https://30anow.github.io/e/aa34d804-4286-4488-a048-9e5277e99107?s=cal
+END:VEVENT
+BEGIN:VEVENT
+UID:c9eea03b-0a85-47ba-9636-1830c088b65e@30anow.github.io
+DTSTAMP:20261130T201512Z
+DTSTART:20261202T000000Z
+DTEND:20261202T030000Z
+SUMMARY:Casey Kearny Band
+LOCATION:Red Fish Taco\, 2052 W County Hwy 30A\, Blue Mountain Beach\, FL
+DESCRIPTION:Catch Casey Kearny Band live from 6:00 PM - 9:00 PM!\n\nTimes\,
+  the live map and the app: https://30anow.github.io/e/c9eea03b-0a85-47ba-9
+ 636-1830c088b65e
+URL:https://30anow.github.io/e/c9eea03b-0a85-47ba-9636-1830c088b65e?s=cal
+END:VEVENT
+BEGIN:VEVENT
+UID:1acf5162-305c-4566-8b78-f4f1f74b4ce1@30anow.github.io
+DTSTAMP:20261130T201512Z
+DTSTART:20261203T220000Z
+DTEND:20261204T030000Z
+SUMMARY:Thursday Night Football
+LOCATION:Red Fish Taco\, 2052 W County Hwy 30A\, Blue Mountain Beach\, FL
+DESCRIPTION:It's Pitcher Night at Red Fish Taco! From 4-9PM make Thursday n
+ ight football even better with a pitcher of your favorite beer or margarit
+ a! Bring your crew\, grab a pitcher\, and let the games begin!\n\nTimes\, 
+ the live map and the app: https://30anow.github.io/e/1acf5162-305c-4566-8b
+ 78-f4f1f74b4ce1
+URL:https://30anow.github.io/e/1acf5162-305c-4566-8b78-f4f1f74b4ce1?s=cal
+END:VEVENT
+BEGIN:VEVENT
+UID:8c1d6abb-2a40-425b-9b41-f0bbefb93d90@30anow.github.io
+DTSTAMP:20261130T201512Z
+DTSTART:20261208T003000Z
+DTEND:20261208T030000Z
+SUMMARY:Brett Stafford
+LOCATION:Red Fish Taco\, 2052 W County Hwy 30A\, Blue Mountain Beach\, FL
+DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/8c
+ 1d6abb-2a40-425b-9b41-f0bbefb93d90
+URL:https://30anow.github.io/e/8c1d6abb-2a40-425b-9b41-f0bbefb93d90?s=cal
+END:VEVENT
+BEGIN:VEVENT
+UID:38fd7359-0850-4ea7-865f-52fd1eaaf2a0@30anow.github.io
+DTSTAMP:20261130T201512Z
+DTSTART:20261209T000000Z
+DTEND:20261209T030000Z
+SUMMARY:Casey Kearny Band
+LOCATION:Red Fish Taco\, 2052 W County Hwy 30A\, Blue Mountain Beach\, FL
+DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/38
+ fd7359-0850-4ea7-865f-52fd1eaaf2a0
+URL:https://30anow.github.io/e/38fd7359-0850-4ea7-865f-52fd1eaaf2a0?s=cal
+END:VEVENT
+BEGIN:VEVENT
+UID:273d6fde-4e3f-40c1-8a18-0c9bad06ac05@30anow.github.io
+DTSTAMP:20261130T201512Z
+DTSTART:20261210T220000Z
+DTEND:20261211T030000Z
+SUMMARY:Thursday Night Football
+LOCATION:Red Fish Taco\, 2052 W County Hwy 30A\, Blue Mountain Beach\, FL
+DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/27
+ 3d6fde-4e3f-40c1-8a18-0c9bad06ac05
+URL:https://30anow.github.io/e/273d6fde-4e3f-40c1-8a18-0c9bad06ac05?s=cal
+END:VEVENT
+BEGIN:VEVENT
+UID:6637bb55-b8d4-480d-a044-013b80a0397e@30anow.github.io
+DTSTAMP:20261130T201512Z
+DTSTART:20261215T003000Z
+DTEND:20261215T030000Z
+SUMMARY:Brett Stafford
+LOCATION:Red Fish Taco\, 2052 W County Hwy 30A\, Blue Mountain Beach\, FL
+DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/66
+ 37bb55-b8d4-480d-a044-013b80a0397e
+URL:https://30anow.github.io/e/6637bb55-b8d4-480d-a044-013b80a0397e?s=cal
+END:VEVENT
+BEGIN:VEVENT
+UID:a0ac4fd6-de04-4e03-a3f1-bf60240f2f19@30anow.github.io
+DTSTAMP:20261130T201512Z
+DTSTART:20261216T000000Z
+DTEND:20261216T030000Z
+SUMMARY:Casey Kearny Band
+LOCATION:Red Fish Taco\, 2052 W County Hwy 30A\, Blue Mountain Beach\, FL
+DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/a0
+ ac4fd6-de04-4e03-a3f1-bf60240f2f19
+URL:https://30anow.github.io/e/a0ac4fd6-de04-4e03-a3f1-bf60240f2f19?s=cal
+END:VEVENT
+BEGIN:VEVENT
+UID:d12fc824-d721-45b0-84dd-da6d4a931bc4@30anow.github.io
+DTSTAMP:20261130T201512Z
+DTSTART:20261217T220000Z
+DTEND:20261218T030000Z
+SUMMARY:Thursday Night Football
+LOCATION:Red Fish Taco\, 2052 W County Hwy 30A\, Blue Mountain Beach\, FL
+DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/d1
+ 2fc824-d721-45b0-84dd-da6d4a931bc4
+URL:https://30anow.github.io/e/d12fc824-d721-45b0-84dd-da6d4a931bc4?s=cal
+END:VEVENT
+BEGIN:VEVENT
+UID:b4ae6cdf-4442-43d5-bec0-f388f59088ca@30anow.github.io
+DTSTAMP:20261130T201512Z
+DTSTART:20261222T003000Z
+DTEND:20261222T030000Z
+SUMMARY:Brett Stafford
+LOCATION:Red Fish Taco\, 2052 W County Hwy 30A\, Blue Mountain Beach\, FL
+DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/b4
+ ae6cdf-4442-43d5-bec0-f388f59088ca
+URL:https://30anow.github.io/e/b4ae6cdf-4442-43d5-bec0-f388f59088ca?s=cal
+END:VEVENT
+BEGIN:VEVENT
+UID:84936ff7-31c7-4153-872e-a8d660bb59d7@30anow.github.io
+DTSTAMP:20261130T201512Z
+DTSTART:20261223T000000Z
+DTEND:20261223T030000Z
+SUMMARY:Casey Kearny Band
+LOCATION:Red Fish Taco\, 2052 W County Hwy 30A\, Blue Mountain Beach\, FL
+DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/84
+ 936ff7-31c7-4153-872e-a8d660bb59d7
+URL:https://30anow.github.io/e/84936ff7-31c7-4153-872e-a8d660bb59d7?s=cal
+END:VEVENT
+BEGIN:VEVENT
+UID:5f37ff34-b2d1-4bed-a3a4-42383249b1b0@30anow.github.io
+DTSTAMP:20261130T201512Z
+DTSTART:20261224T220000Z
+DTEND:20261225T030000Z
+SUMMARY:Thursday Night Football
+LOCATION:Red Fish Taco\, 2052 W County Hwy 30A\, Blue Mountain Beach\, FL
+DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/5f
+ 37ff34-b2d1-4bed-a3a4-42383249b1b0
+URL:https://30anow.github.io/e/5f37ff34-b2d1-4bed-a3a4-42383249b1b0?s=cal
+END:VEVENT
+BEGIN:VEVENT
+UID:795de45c-6510-42e2-a349-4443e7d4beb9@30anow.github.io
+DTSTAMP:20261130T201512Z
+DTSTART:20261229T003000Z
+DTEND:20261229T030000Z
+SUMMARY:Brett Stafford
+LOCATION:Red Fish Taco\, 2052 W County Hwy 30A\, Blue Mountain Beach\, FL
+DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/79
+ 5de45c-6510-42e2-a349-4443e7d4beb9
+URL:https://30anow.github.io/e/795de45c-6510-42e2-a349-4443e7d4beb9?s=cal
+END:VEVENT
+BEGIN:VEVENT
+UID:3ba0fd47-7799-4a56-8928-a9a9da96ad61@30anow.github.io
+DTSTAMP:20261130T201512Z
+DTSTART:20261230T000000Z
+DTEND:20261230T030000Z
+SUMMARY:Casey Kearny Band
+LOCATION:Red Fish Taco\, 2052 W County Hwy 30A\, Blue Mountain Beach\, FL
+DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/3b
+ a0fd47-7799-4a56-8928-a9a9da96ad61
+URL:https://30anow.github.io/e/3ba0fd47-7799-4a56-8928-a9a9da96ad61?s=cal
 END:VEVENT
 END:VCALENDAR
