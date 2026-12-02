@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//30A Now//Calendar feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Lupin Beach on 30A Now
+X-WR-CALDESC:Every event at Lupin Beach listed on 30A Now\, kept up to date
+ : https://30anow.github.io/venues/lupin-beach/
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:8d2ab4f6-7f63-44ca-9427-d3e29fb4fab5@30anow.github.io
+DTSTAMP:20261202T213447Z
+DTSTART:20261205T170000Z
+DTEND:20261205T220000Z
+SUMMARY:Open House
+LOCATION:Lupin Beach\, Inlet Beach\, Santa Rosa Beach\, FL
+DESCRIPTION:Discover Lupin Beach\, 30A’s newest Gulf-front community\, du
+ ring its first-ever open house hosted by LaFlure & Vice. Taking place Satu
+ rday\, December 5\, from 11 AM to 4 PM\, the event invites visitors to exp
+ lore this unique coastal community and tour its beautiful homes. See the n
+ eighborhood’s progress firsthand\, from vacant homesites full of potenti
+ al to fully completed residences. No tickets or RS…\n\nTimes\, the live 
+ map and the app: https://30anow.github.io/e/8d2ab4f6-7f63-44ca-9427-d3e29f
+ b4fab5
+URL:https://30anow.github.io/e/8d2ab4f6-7f63-44ca-9427-d3e29fb4fab5?s=cal
+END:VEVENT
+END:VCALENDAR

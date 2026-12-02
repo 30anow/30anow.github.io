@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:8fd0c246-af55-4b4e-a958-78b1071a5805@30anow.github.io
-DTSTAMP:20261202T162323Z
+DTSTAMP:20261202T213447Z
 DTSTART:20261224T230000Z
 DTEND:20261225T010000Z
 SUMMARY:Wine Walk
@@ -19,5 +19,21 @@ LOCATION:Gulf Place\, Santa Rosa Beach\, FL
 DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/8f
  d0c246-af55-4b4e-a958-78b1071a5805
 URL:https://30anow.github.io/e/8fd0c246-af55-4b4e-a958-78b1071a5805?s=cal
+END:VEVENT
+BEGIN:VEVENT
+UID:95bcd1ce-45e3-48f3-beae-4ad801987227@30anow.github.io
+DTSTAMP:20261202T213447Z
+DTSTART:20270101T170000Z
+DTEND:20270101T200000Z
+SUMMARY:SWFD Polar Bear Plunge
+LOCATION:Gulf Place\, Santa Rosa Beach\, FL
+DESCRIPTION:South Walton Fire District is hosting the 13th Annual Polar Bea
+ r Plunge on New Year’s Day at Shunk Gulley Oyster Bar. Funds collected a
+ t the event will benefit South Walton Fire District’s community educatio
+ n programs. Online registration. Sign-up is being conducted online only. Y
+ ou can sign up ahead of time or on the day of…\n\nTimes\, the live map a
+ nd the app: https://30anow.github.io/e/95bcd1ce-45e3-48f3-beae-4ad80198722
+ 7
+URL:https://30anow.github.io/e/95bcd1ce-45e3-48f3-beae-4ad801987227?s=cal
 END:VEVENT
 END:VCALENDAR
