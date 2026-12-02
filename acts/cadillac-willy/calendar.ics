@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:0035f60c-1ce8-4f82-80f8-16aa51a2e578@30anow.github.io
-DTSTAMP:20261202T080218Z
+DTSTAMP:20261202T123114Z
 DTSTART:20261205T000000Z
 DTEND:20261205T030000Z
 SUMMARY:Cadillac Willy
@@ -23,13 +23,17 @@ URL:https://30anow.github.io/e/0035f60c-1ce8-4f82-80f8-16aa51a2e578?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:1df56f66-2b10-41dc-92b7-57091c63241a@30anow.github.io
-DTSTAMP:20261202T080218Z
+DTSTAMP:20261202T123114Z
 DTSTART:20261219T000000Z
 DTEND:20261219T030000Z
 SUMMARY:Cadillac Willy
 LOCATION:Red Fish Taco\, 2052 W County Hwy 30A\, Blue Mountain Beach\, FL
-DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/1d
- f56f66-2b10-41dc-92b7-57091c63241a
+DESCRIPTION:Cadillac Willy is live and local at Red Fish Taco 6pm til 9pm. 
+ Live music is central to Red Fish Taco’s festive atmosphere featuring lo
+ cal and visiting musicians performing in the outdoor covered Garden Room. 
+ See the lineup of performances coming up this month. Red Fish Taco is loca
+ ted in the heart of Blue Mountain…\n\nTimes\, the live map and the app: 
+ https://30anow.github.io/e/1df56f66-2b10-41dc-92b7-57091c63241a
 URL:https://30anow.github.io/e/1df56f66-2b10-41dc-92b7-57091c63241a?s=cal
 END:VEVENT
 END:VCALENDAR

@@ -9,4 +9,20 @@ X-WR-CALDESC:Every event at Seaside listed on 30A Now\, kept up to date: ht
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:c0b17639-3e8a-490a-880f-733272645ea2@30anow.github.io
+DTSTAMP:20261202T123114Z
+DTSTART:20261204T223000Z
+DTEND:20261204T233000Z
+SUMMARY:Sea Shul Public Menorah Lighting
+LOCATION:Seaside\, Santa Rosa Beach\, FL
+DESCRIPTION:Celebrate Chanukah with Sea Shul!\nJoin the Sea Shul community 
+ for our Public Menorah Lighting as we come together to celebrate Chanukah.
+  Gather with family\, friends\, and our community for a festive Menorah Li
+ ghting\, and a taste of holiday treats at Solomon Square in Seaside. We lo
+ ok forward to celebrating with you!\nLearn More Here\n\nTimes\, the live m
+ ap and the app: https://30anow.github.io/e/c0b17639-3e8a-490a-880f-7332726
+ 45ea2
+URL:https://30anow.github.io/e/c0b17639-3e8a-490a-880f-733272645ea2?s=cal
+END:VEVENT
 END:VCALENDAR

@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:84db2732-9f1a-4a86-bf8f-a3d90d3914cf@30anow.github.io
-DTSTAMP:20261202T080218Z
+DTSTAMP:20261202T123114Z
 DTSTART:20261203T010000Z
 DTEND:20261203T030000Z
 SUMMARY:Free Comedy Show
@@ -23,42 +23,47 @@ URL:https://30anow.github.io/e/84db2732-9f1a-4a86-bf8f-a3d90d3914cf?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:f3c4c969-f657-4f04-91d0-4b3bb2627c42@30anow.github.io
-DTSTAMP:20261202T080218Z
+DTSTAMP:20261202T123114Z
 DTSTART:20261204T000000Z
 DTEND:20261204T030000Z
 SUMMARY:Outro
 LOCATION:Stinky's Bait Shack\, 5994 W County Hwy 30A\, Dune Allen\, FL
-DESCRIPTION:Catch Outro live from 6:00 PM - 9:00 PM!\n\nTimes\, the live ma
- p and the app: https://30anow.github.io/e/f3c4c969-f657-4f04-91d0-4b3bb262
- 7c42
+DESCRIPTION:Free\n\nCatch Outro live from 6:00 PM - 9:00 PM!\n\nTimes\, the
+  live map and the app: https://30anow.github.io/e/f3c4c969-f657-4f04-91d0-
+ 4b3bb2627c42
 URL:https://30anow.github.io/e/f3c4c969-f657-4f04-91d0-4b3bb2627c42?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:2a4ff137-a182-4877-98a5-3a60693e4c45@30anow.github.io
-DTSTAMP:20261202T080218Z
+DTSTAMP:20261202T123114Z
 DTSTART:20261205T010000Z
 DTEND:20261205T040000Z
 SUMMARY:Rhino Jockeys + Matt Miller
 LOCATION:Stinky's Bait Shack\, 5994 W County Hwy 30A\, Dune Allen\, FL
-DESCRIPTION:Catch Rhino Jockeys + Matt Miller live from 7:00 PM - 10:00 PM!
- \n\nTimes\, the live map and the app: https://30anow.github.io/e/2a4ff137-
- a182-4877-98a5-3a60693e4c45
+DESCRIPTION:Free\n\nCatch Rhino Jockeys + Matt Miller live from 7:00 PM - 1
+ 0:00 PM!\n\nTimes\, the live map and the app: https://30anow.github.io/e/2
+ a4ff137-a182-4877-98a5-3a60693e4c45
 URL:https://30anow.github.io/e/2a4ff137-a182-4877-98a5-3a60693e4c45?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:0a29c5a0-3815-4aec-a57d-c7e0a0aba121@30anow.github.io
-DTSTAMP:20261202T080218Z
+DTSTAMP:20261202T123114Z
 DTSTART:20261206T010000Z
 DTEND:20261206T040000Z
 SUMMARY:Dion Jones & The Neon Tears
 LOCATION:Stinky's Bait Shack\, 5994 W County Hwy 30A\, Dune Allen\, FL
-DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/0a
- 29c5a0-3815-4aec-a57d-c7e0a0aba121
+DESCRIPTION:Free\n\nDion Jones & The Neon Tears on stage Friday nights from
+  7-10pm at Stinky’s Bait Shack. No cover! See monthly music/event lineup
+  below. Stinky’s Bait Shack is a longtime favorite bar\, bait shop and h
+ angout located next to Stinky’s Fish Camp restaurant on the west side of
+  Scenic 30A in South Walton\, Florida. The Bait…\n\nTimes\, the live map
+  and the app: https://30anow.github.io/e/0a29c5a0-3815-4aec-a57d-c7e0a0aba
+ 121
 URL:https://30anow.github.io/e/0a29c5a0-3815-4aec-a57d-c7e0a0aba121?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:b80a3b6b-a1ba-4b88-9358-fe7f3f476c4c@30anow.github.io
-DTSTAMP:20261202T080218Z
+DTSTAMP:20261202T123114Z
 DTSTART:20261206T170000Z
 DTEND:20261206T200000Z
 SUMMARY:Steenos + John Reinlie @ Brunch
@@ -69,7 +74,7 @@ URL:https://30anow.github.io/e/b80a3b6b-a1ba-4b88-9358-fe7f3f476c4c?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:3e3db4fe-31f6-4a3c-984a-24af941a5c5a@30anow.github.io
-DTSTAMP:20261202T080218Z
+DTSTAMP:20261202T123114Z
 DTSTART:20261206T220000Z
 DTEND:20261207T000000Z
 SUMMARY:Free Bingo
@@ -80,62 +85,85 @@ URL:https://30anow.github.io/e/3e3db4fe-31f6-4a3c-984a-24af941a5c5a?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:b56dcc84-d197-4e44-8eef-1ce3946663c5@30anow.github.io
-DTSTAMP:20261202T080218Z
+DTSTAMP:20261202T123114Z
 DTSTART:20261208T000000Z
 DTEND:20261208T030000Z
 SUMMARY:Steve's Music Bingo
 LOCATION:Stinky's Bait Shack\, 5994 W County Hwy 30A\, Dune Allen\, FL
-DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/b5
- 6dcc84-d197-4e44-8eef-1ce3946663c5
+DESCRIPTION:Free\n\nJoin Stinky’s Bait Shack on Monday nights from 6–9p
+ m for free Music Bingo featuring your favorite songs\, exciting prizes\, a
+ nd nonstop fun hosted by Steve’s DJ. Bring your crew and play along! MOR
+ E Bait Shack Bingo on Sundays at 4pm: Free Bingo Sundays is a fun\, laid-b
+ ack way to wrap up the weekend along Scenic…\n\nTimes\, the live map and
+  the app: https://30anow.github.io/e/b56dcc84-d197-4e44-8eef-1ce3946663c5
 URL:https://30anow.github.io/e/b56dcc84-d197-4e44-8eef-1ce3946663c5?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:10693e19-3403-4330-8298-472337820e03@30anow.github.io
-DTSTAMP:20261202T080218Z
+DTSTAMP:20261202T123114Z
 DTSTART:20261209T000000Z
 DTEND:20261209T030000Z
 SUMMARY:MECO
 LOCATION:Stinky's Bait Shack\, 5994 W County Hwy 30A\, Dune Allen\, FL
-DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/10
- 693e19-3403-4330-8298-472337820e03
+DESCRIPTION:Free\n\nLIVE at Stinky’s Bait Shack tonight from 6pm til 9pm!
+  Performance by MECO: Chris Alvarado\, Scott Rockwood\, Matt Miller & John
+  Reinlie. No cover! See live entertainment/event schedule below. Stinky’
+ s Bait Shack is a longtime favorite bar\, bait shop and hangout located ne
+ xt to Stinky’s Fish Camp restaurant on the west side of Scenic 30A…\n\
+ nTimes\, the live map and the app: https://30anow.github.io/e/10693e19-340
+ 3-4330-8298-472337820e03
 URL:https://30anow.github.io/e/10693e19-3403-4330-8298-472337820e03?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:b1db714d-33ec-49af-874b-118b93c46fd2@30anow.github.io
-DTSTAMP:20261202T080218Z
+DTSTAMP:20261202T123114Z
 DTSTART:20261211T000000Z
 DTEND:20261211T030000Z
 SUMMARY:Outro
 LOCATION:Stinky's Bait Shack\, 5994 W County Hwy 30A\, Dune Allen\, FL
-DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/b1
- db714d-33ec-49af-874b-118b93c46fd2
+DESCRIPTION:Free\n\nOutro Band LIVE at Stinky’s Bait Shack from 6 – 9pm
+ . No cover! See monthly music/event lineup below. Stinky’s Bait Shack is
+  a longtime favorite bar\, bait shop and hangout located next to Stinky’
+ s Fish Camp restaurant on the west side of Scenic 30A in South Walton\, Fl
+ orida. The Bait Shack opens early for coffee…\n\nTimes\, the live map an
+ d the app: https://30anow.github.io/e/b1db714d-33ec-49af-874b-118b93c46fd2
 URL:https://30anow.github.io/e/b1db714d-33ec-49af-874b-118b93c46fd2?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:d763c4b0-bd25-4f71-8667-3b9527a1cc90@30anow.github.io
-DTSTAMP:20261202T080218Z
+DTSTAMP:20261202T123114Z
 DTSTART:20261212T010000Z
 DTEND:20261212T040000Z
 SUMMARY:Rhino Jockeys + Matt Miller
 LOCATION:Stinky's Bait Shack\, 5994 W County Hwy 30A\, Dune Allen\, FL
-DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/d7
- 63c4b0-bd25-4f71-8667-3b9527a1cc90
+DESCRIPTION:Free\n\nRhino Jockeys + Matt Miller on stage Friday night at St
+ inky’s Bait Shack 7-10pm. High-grade\, retro-glide\, future-perfect\, sw
+ ingin’ vibe\, unfiltered party music. No cover! See monthly live enterta
+ inment/events lineup below. Stinky’s Bait Shack is a longtime favorite b
+ ar\, bait shop and hangout located next to Stinky’s Fish Camp restaurant
+  on the west side of Scenic…\n\nTimes\, the live map and the app: https:
+ //30anow.github.io/e/d763c4b0-bd25-4f71-8667-3b9527a1cc90
 URL:https://30anow.github.io/e/d763c4b0-bd25-4f71-8667-3b9527a1cc90?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:bd0dd289-57fc-4bdf-ae20-622aceb2676e@30anow.github.io
-DTSTAMP:20261202T080218Z
+DTSTAMP:20261202T123114Z
 DTSTART:20261213T010000Z
 DTEND:20261213T040000Z
 SUMMARY:Dion Jones & The Neon Tears
 LOCATION:Stinky's Bait Shack\, 5994 W County Hwy 30A\, Dune Allen\, FL
-DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/bd
- 0dd289-57fc-4bdf-ae20-622aceb2676e
+DESCRIPTION:Free\n\nDion Jones & The Neon Tears on stage Friday nights from
+  7-10pm at Stinky’s Bait Shack. No cover! See monthly music/event lineup
+  below. Stinky’s Bait Shack is a longtime favorite bar\, bait shop and h
+ angout located next to Stinky’s Fish Camp restaurant on the west side of
+  Scenic 30A in South Walton\, Florida. The Bait…\n\nTimes\, the live map
+  and the app: https://30anow.github.io/e/bd0dd289-57fc-4bdf-ae20-622aceb26
+ 76e
 URL:https://30anow.github.io/e/bd0dd289-57fc-4bdf-ae20-622aceb2676e?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:379bf0fc-88a4-4eda-a7d8-f4f235aa14dc@30anow.github.io
-DTSTAMP:20261202T080218Z
+DTSTAMP:20261202T123114Z
 DTSTART:20261213T170000Z
 DTEND:20261213T200000Z
 SUMMARY:Steenos + John Reinlie @ Brunch
@@ -146,7 +174,7 @@ URL:https://30anow.github.io/e/379bf0fc-88a4-4eda-a7d8-f4f235aa14dc?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:ec56499d-83af-481c-a6ab-1d88789c9bfa@30anow.github.io
-DTSTAMP:20261202T080218Z
+DTSTAMP:20261202T123114Z
 DTSTART:20261213T220000Z
 DTEND:20261214T000000Z
 SUMMARY:Free Bingo
@@ -157,73 +185,100 @@ URL:https://30anow.github.io/e/ec56499d-83af-481c-a6ab-1d88789c9bfa?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:8f60a744-0e8a-4bfb-b078-8fa2a98a6c5e@30anow.github.io
-DTSTAMP:20261202T080218Z
+DTSTAMP:20261202T123114Z
 DTSTART:20261215T000000Z
 DTEND:20261215T030000Z
 SUMMARY:Steve's Music Bingo
 LOCATION:Stinky's Bait Shack\, 5994 W County Hwy 30A\, Dune Allen\, FL
-DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/8f
- 60a744-0e8a-4bfb-b078-8fa2a98a6c5e
+DESCRIPTION:Free\n\nJoin Stinky’s Bait Shack on Monday nights from 6–9p
+ m for free Music Bingo featuring your favorite songs\, exciting prizes\, a
+ nd nonstop fun hosted by Steve’s DJ. Bring your crew and play along! MOR
+ E Bait Shack Bingo on Sundays at 4pm: Free Bingo Sundays is a fun\, laid-b
+ ack way to wrap up the weekend along Scenic…\n\nTimes\, the live map and
+  the app: https://30anow.github.io/e/8f60a744-0e8a-4bfb-b078-8fa2a98a6c5e
 URL:https://30anow.github.io/e/8f60a744-0e8a-4bfb-b078-8fa2a98a6c5e?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:b062b9db-f25a-4201-be6b-26f2fa6736df@30anow.github.io
-DTSTAMP:20261202T080218Z
+DTSTAMP:20261202T123114Z
 DTSTART:20261216T000000Z
 DTEND:20261216T030000Z
 SUMMARY:MECO
 LOCATION:Stinky's Bait Shack\, 5994 W County Hwy 30A\, Dune Allen\, FL
-DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/b0
- 62b9db-f25a-4201-be6b-26f2fa6736df
+DESCRIPTION:Free\n\nLIVE at Stinky’s Bait Shack tonight from 6pm til 9pm!
+  Performance by MECO: Chris Alvarado\, Scott Rockwood\, Matt Miller & John
+  Reinlie. No cover! See live entertainment/event schedule below. Stinky’
+ s Bait Shack is a longtime favorite bar\, bait shop and hangout located ne
+ xt to Stinky’s Fish Camp restaurant on the west side of Scenic 30A…\n\
+ nTimes\, the live map and the app: https://30anow.github.io/e/b062b9db-f25
+ a-4201-be6b-26f2fa6736df
 URL:https://30anow.github.io/e/b062b9db-f25a-4201-be6b-26f2fa6736df?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:7adaccd3-a7b7-4037-9315-f42230e3b49d@30anow.github.io
-DTSTAMP:20261202T080218Z
+DTSTAMP:20261202T123114Z
 DTSTART:20261217T010000Z
 DTEND:20261217T030000Z
 SUMMARY:Free Comedy Show
 LOCATION:Stinky's Bait Shack\, 5994 W County Hwy 30A\, Dune Allen\, FL
-DESCRIPTION:Free\n\nTimes\, the live map and the app: https://30anow.github
- .io/e/7adaccd3-a7b7-4037-9315-f42230e3b49d
+DESCRIPTION:Free\n\nCome out for the Comedy Show on stage at Stinky’s Bai
+ t Shack tonight starting at 7pm. Two Comedy Shows coming this month: Dec 2
+  & 16. No cover! See monthly music and events lineup below. Stinky’s Bai
+ t Shack is a longtime favorite bar\, bait shop and hangout located next to
+  Stinky’s Fish Camp restaurant on…\n\nTimes\, the live map and the app
+ : https://30anow.github.io/e/7adaccd3-a7b7-4037-9315-f42230e3b49d
 URL:https://30anow.github.io/e/7adaccd3-a7b7-4037-9315-f42230e3b49d?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:f3a70173-8ccb-4bb8-9951-3400aa95a1a5@30anow.github.io
-DTSTAMP:20261202T080218Z
+DTSTAMP:20261202T123114Z
 DTSTART:20261218T000000Z
 DTEND:20261218T030000Z
 SUMMARY:Outro
 LOCATION:Stinky's Bait Shack\, 5994 W County Hwy 30A\, Dune Allen\, FL
-DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/f3
- a70173-8ccb-4bb8-9951-3400aa95a1a5
+DESCRIPTION:Free\n\nOutro Band LIVE at Stinky’s Bait Shack from 6 – 9pm
+ . No cover! See monthly music/event lineup below. Stinky’s Bait Shack is
+  a longtime favorite bar\, bait shop and hangout located next to Stinky’
+ s Fish Camp restaurant on the west side of Scenic 30A in South Walton\, Fl
+ orida. The Bait Shack opens early for coffee…\n\nTimes\, the live map an
+ d the app: https://30anow.github.io/e/f3a70173-8ccb-4bb8-9951-3400aa95a1a5
 URL:https://30anow.github.io/e/f3a70173-8ccb-4bb8-9951-3400aa95a1a5?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:9a7ac7d5-9a76-4a5e-8709-dff9575f67c9@30anow.github.io
-DTSTAMP:20261202T080218Z
+DTSTAMP:20261202T123114Z
 DTSTART:20261219T010000Z
 DTEND:20261219T040000Z
 SUMMARY:Rhino Jockeys + Matt Miller
 LOCATION:Stinky's Bait Shack\, 5994 W County Hwy 30A\, Dune Allen\, FL
-DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/9a
- 7ac7d5-9a76-4a5e-8709-dff9575f67c9
+DESCRIPTION:Free\n\nRhino Jockeys + Matt Miller on stage Friday night at St
+ inky’s Bait Shack 7-10pm. High-grade\, retro-glide\, future-perfect\, sw
+ ingin’ vibe\, unfiltered party music. No cover! See monthly live enterta
+ inment/events lineup below. Stinky’s Bait Shack is a longtime favorite b
+ ar\, bait shop and hangout located next to Stinky’s Fish Camp restaurant
+  on the west side of Scenic…\n\nTimes\, the live map and the app: https:
+ //30anow.github.io/e/9a7ac7d5-9a76-4a5e-8709-dff9575f67c9
 URL:https://30anow.github.io/e/9a7ac7d5-9a76-4a5e-8709-dff9575f67c9?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:67abc083-be5b-45bf-8891-965d656663bd@30anow.github.io
-DTSTAMP:20261202T080218Z
+DTSTAMP:20261202T123114Z
 DTSTART:20261220T010000Z
 DTEND:20261220T040000Z
 SUMMARY:Dion Jones & The Neon Tears
 LOCATION:Stinky's Bait Shack\, 5994 W County Hwy 30A\, Dune Allen\, FL
-DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/67
- abc083-be5b-45bf-8891-965d656663bd
+DESCRIPTION:Free\n\nDion Jones & The Neon Tears on stage Friday nights from
+  7-10pm at Stinky’s Bait Shack. No cover! See monthly music/event lineup
+  below. Stinky’s Bait Shack is a longtime favorite bar\, bait shop and h
+ angout located next to Stinky’s Fish Camp restaurant on the west side of
+  Scenic 30A in South Walton\, Florida. The Bait…\n\nTimes\, the live map
+  and the app: https://30anow.github.io/e/67abc083-be5b-45bf-8891-965d65666
+ 3bd
 URL:https://30anow.github.io/e/67abc083-be5b-45bf-8891-965d656663bd?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:2d00feee-06b9-4be2-a257-e7e3bd997688@30anow.github.io
-DTSTAMP:20261202T080218Z
+DTSTAMP:20261202T123114Z
 DTSTART:20261220T170000Z
 DTEND:20261220T200000Z
 SUMMARY:Steenos + John Reinlie @ Brunch
@@ -234,7 +289,7 @@ URL:https://30anow.github.io/e/2d00feee-06b9-4be2-a257-e7e3bd997688?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:d28d0988-0170-4e24-a497-31751f790631@30anow.github.io
-DTSTAMP:20261202T080218Z
+DTSTAMP:20261202T123114Z
 DTSTART:20261220T220000Z
 DTEND:20261221T000000Z
 SUMMARY:Free Bingo
@@ -245,29 +300,38 @@ URL:https://30anow.github.io/e/d28d0988-0170-4e24-a497-31751f790631?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:973763ad-ac82-4f72-be46-61b067c9ca2a@30anow.github.io
-DTSTAMP:20261202T080218Z
+DTSTAMP:20261202T123114Z
 DTSTART:20261222T000000Z
 DTEND:20261222T030000Z
 SUMMARY:Steve's Music Bingo
 LOCATION:Stinky's Bait Shack\, 5994 W County Hwy 30A\, Dune Allen\, FL
-DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/97
- 3763ad-ac82-4f72-be46-61b067c9ca2a
+DESCRIPTION:Free\n\nJoin Stinky’s Bait Shack on Monday nights from 6–9p
+ m for free Music Bingo featuring your favorite songs\, exciting prizes\, a
+ nd nonstop fun hosted by Steve’s DJ. Bring your crew and play along! MOR
+ E Bait Shack Bingo on Sundays at 4pm: Free Bingo Sundays is a fun\, laid-b
+ ack way to wrap up the weekend along Scenic…\n\nTimes\, the live map and
+  the app: https://30anow.github.io/e/973763ad-ac82-4f72-be46-61b067c9ca2a
 URL:https://30anow.github.io/e/973763ad-ac82-4f72-be46-61b067c9ca2a?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:a32fac4c-4b6d-483e-9080-91fceaa56e66@30anow.github.io
-DTSTAMP:20261202T080218Z
+DTSTAMP:20261202T123114Z
 DTSTART:20261223T000000Z
 DTEND:20261223T030000Z
 SUMMARY:MECO
 LOCATION:Stinky's Bait Shack\, 5994 W County Hwy 30A\, Dune Allen\, FL
-DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/a3
- 2fac4c-4b6d-483e-9080-91fceaa56e66
+DESCRIPTION:Free\n\nLIVE at Stinky’s Bait Shack tonight from 6pm til 9pm!
+  Performance by MECO: Chris Alvarado\, Scott Rockwood\, Matt Miller & John
+  Reinlie. No cover! See live entertainment/event schedule below. Stinky’
+ s Bait Shack is a longtime favorite bar\, bait shop and hangout located ne
+ xt to Stinky’s Fish Camp restaurant on the west side of Scenic 30A…\n\
+ nTimes\, the live map and the app: https://30anow.github.io/e/a32fac4c-4b6
+ d-483e-9080-91fceaa56e66
 URL:https://30anow.github.io/e/a32fac4c-4b6d-483e-9080-91fceaa56e66?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:701a08cc-d1c1-47e2-8c1d-8e62188fff3e@30anow.github.io
-DTSTAMP:20261202T080218Z
+DTSTAMP:20261202T123114Z
 DTSTART:20261225T000000Z
 DTEND:20261225T030000Z
 SUMMARY:Outro
@@ -278,7 +342,7 @@ URL:https://30anow.github.io/e/701a08cc-d1c1-47e2-8c1d-8e62188fff3e?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:e8d35f44-2a2d-4a0e-884f-295a77b89458@30anow.github.io
-DTSTAMP:20261202T080218Z
+DTSTAMP:20261202T123114Z
 DTSTART:20261226T010000Z
 DTEND:20261226T040000Z
 SUMMARY:Rhino Jockeys + Matt Miller
@@ -289,18 +353,23 @@ URL:https://30anow.github.io/e/e8d35f44-2a2d-4a0e-884f-295a77b89458?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:17f840bd-00ec-4c02-912c-c6db2bfa3971@30anow.github.io
-DTSTAMP:20261202T080218Z
+DTSTAMP:20261202T123114Z
 DTSTART:20261227T010000Z
 DTEND:20261227T040000Z
 SUMMARY:Dion Jones & The Neon Tears
 LOCATION:Stinky's Bait Shack\, 5994 W County Hwy 30A\, Dune Allen\, FL
-DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/17
- f840bd-00ec-4c02-912c-c6db2bfa3971
+DESCRIPTION:Free\n\nDion Jones & The Neon Tears on stage Friday nights from
+  7-10pm at Stinky’s Bait Shack. No cover! See monthly music/event lineup
+  below. Stinky’s Bait Shack is a longtime favorite bar\, bait shop and h
+ angout located next to Stinky’s Fish Camp restaurant on the west side of
+  Scenic 30A in South Walton\, Florida. The Bait…\n\nTimes\, the live map
+  and the app: https://30anow.github.io/e/17f840bd-00ec-4c02-912c-c6db2bfa3
+ 971
 URL:https://30anow.github.io/e/17f840bd-00ec-4c02-912c-c6db2bfa3971?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:5cad2db2-ce87-405f-9bdb-7591ea476f4d@30anow.github.io
-DTSTAMP:20261202T080218Z
+DTSTAMP:20261202T123114Z
 DTSTART:20261227T170000Z
 DTEND:20261227T200000Z
 SUMMARY:Steenos + John Reinlie @ Brunch
@@ -311,7 +380,7 @@ URL:https://30anow.github.io/e/5cad2db2-ce87-405f-9bdb-7591ea476f4d?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:a4e323e2-0da9-40e5-a0a0-bfa4b7000593@30anow.github.io
-DTSTAMP:20261202T080218Z
+DTSTAMP:20261202T123114Z
 DTSTART:20261227T220000Z
 DTEND:20261228T000000Z
 SUMMARY:Free Bingo
@@ -322,35 +391,107 @@ URL:https://30anow.github.io/e/a4e323e2-0da9-40e5-a0a0-bfa4b7000593?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:a1013335-1aed-4875-9d7f-1b517a05d801@30anow.github.io
-DTSTAMP:20261202T080218Z
+DTSTAMP:20261202T123114Z
 DTSTART:20261228T000000Z
 DTEND:20261228T030000Z
 SUMMARY:River Dan
 LOCATION:Stinky's Bait Shack\, 5994 W County Hwy 30A\, Dune Allen\, FL
-DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/a1
- 013335-1aed-4875-9d7f-1b517a05d801
+DESCRIPTION:River Dan is LIVE at Stinky’s Bait Shack tonight from 6pm til
+  9pm! See live entertainment/event schedule below. Stinky’s Bait Shack i
+ s a longtime favorite bar\, bait shop and hangout located next to Stinky
+ ’s Fish Camp restaurant on the west side of Scenic 30A in South Walton\,
+  Florida. The Bait Shack opens early for coffee…\n\nTimes\, the live map
+  and the app: https://30anow.github.io/e/a1013335-1aed-4875-9d7f-1b517a05d
+ 801
 URL:https://30anow.github.io/e/a1013335-1aed-4875-9d7f-1b517a05d801?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:be26aa22-f806-43f0-92c9-dc52a5a22a22@30anow.github.io
-DTSTAMP:20261202T080218Z
+DTSTAMP:20261202T123114Z
 DTSTART:20261229T000000Z
 DTEND:20261229T030000Z
 SUMMARY:Zack Miller
 LOCATION:Stinky's Bait Shack\, 5994 W County Hwy 30A\, Dune Allen\, FL
-DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/be
- 26aa22-f806-43f0-92c9-dc52a5a22a22
+DESCRIPTION:Zack Miller is LIVE at Stinky’s Bait Shack from 6pm til 9pm! 
+ See live entertainment/event schedule below. Stinky’s Bait Shack is a lo
+ ngtime favorite bar\, bait shop and hangout located next to Stinky’s Fis
+ h Camp restaurant on the west side of Scenic 30A in South Walton\, Florida
+ . The Bait Shack opens early for coffee and…\n\nTimes\, the live map and
+  the app: https://30anow.github.io/e/be26aa22-f806-43f0-92c9-dc52a5a22a22
 URL:https://30anow.github.io/e/be26aa22-f806-43f0-92c9-dc52a5a22a22?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:08f6f603-93bc-47e8-a2e1-1c5a4992e920@30anow.github.io
-DTSTAMP:20261202T080218Z
+DTSTAMP:20261202T123114Z
 DTSTART:20261230T000000Z
 DTEND:20261230T030000Z
 SUMMARY:MECO
 LOCATION:Stinky's Bait Shack\, 5994 W County Hwy 30A\, Dune Allen\, FL
-DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/08
- f6f603-93bc-47e8-a2e1-1c5a4992e920
+DESCRIPTION:Free\n\nLIVE at Stinky’s Bait Shack tonight from 6pm til 9pm!
+  Performance by MECO: Chris Alvarado\, Scott Rockwood\, Matt Miller & John
+  Reinlie. No cover! See live entertainment/event schedule below. Stinky’
+ s Bait Shack is a longtime favorite bar\, bait shop and hangout located ne
+ xt to Stinky’s Fish Camp restaurant on the west side of Scenic 30A…\n\
+ nTimes\, the live map and the app: https://30anow.github.io/e/08f6f603-93b
+ c-47e8-a2e1-1c5a4992e920
 URL:https://30anow.github.io/e/08f6f603-93bc-47e8-a2e1-1c5a4992e920?s=cal
+END:VEVENT
+BEGIN:VEVENT
+UID:1894b98d-04db-44f6-8beb-06795a4f3e08@30anow.github.io
+DTSTAMP:20261202T123114Z
+DTSTART:20261231T000000Z
+DTEND:20261231T030000Z
+SUMMARY:The Kennedy's
+LOCATION:Stinky's Bait Shack\, 5994 W County Hwy 30A\, Dune Allen\, FL
+DESCRIPTION:Free\n\nLIVE at Stinky’s Bait Shack tonight from 6pm til 9pm!
+  Performance by The Kennedy’s. No cover! See live entertainment/event sc
+ hedule below. Stinky’s Bait Shack is a longtime favorite bar\, bait shop
+  and hangout located next to Stinky’s Fish Camp restaurant on the west s
+ ide of Scenic 30A in South Walton\, Florida. The Bait Shack opens…\n\nTi
+ mes\, the live map and the app: https://30anow.github.io/e/1894b98d-04db-4
+ 4f6-8beb-06795a4f3e08
+URL:https://30anow.github.io/e/1894b98d-04db-44f6-8beb-06795a4f3e08?s=cal
+END:VEVENT
+BEGIN:VEVENT
+UID:b5f38af0-33b9-47c9-91af-f5310f2b47c0@30anow.github.io
+DTSTAMP:20261202T123114Z
+DTSTART:20261231T180000Z
+DTEND:20261231T210000Z
+SUMMARY:Black Creek Band
+LOCATION:Stinky's Bait Shack\, 5994 W County Hwy 30A\, Dune Allen\, FL
+DESCRIPTION:Free\n\nCome out for Stinky’s Noon Year’s Eve party happeni
+ ng at Stinky’s Bait Shack from 12-3pm\, with Black Creek String Band on 
+ stage. Celebrate Noon Year’s Eve next door at Stinky’s Fish Camp for l
+ unch! No cover! See monthly music/event lineup below. Stinky’s Bait Shac
+ k is a longtime favorite bar\, bait shop and hangout located next…\n\nTi
+ mes\, the live map and the app: https://30anow.github.io/e/b5f38af0-33b9-4
+ 7c9-91af-f5310f2b47c0
+URL:https://30anow.github.io/e/b5f38af0-33b9-47c9-91af-f5310f2b47c0?s=cal
+END:VEVENT
+BEGIN:VEVENT
+UID:a9bc901c-8eee-476b-8cca-2700b6f3b228@30anow.github.io
+DTSTAMP:20261202T123114Z
+DTSTART:20270101T000000Z
+DTEND:20270101T030000Z
+SUMMARY:Outro
+LOCATION:Stinky's Bait Shack\, 5994 W County Hwy 30A\, Dune Allen\, FL
+DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/a9
+ bc901c-8eee-476b-8cca-2700b6f3b228
+URL:https://30anow.github.io/e/a9bc901c-8eee-476b-8cca-2700b6f3b228?s=cal
+END:VEVENT
+BEGIN:VEVENT
+UID:c081116a-f092-4a6a-a6e3-982dddd4e2fc@30anow.github.io
+DTSTAMP:20261202T123114Z
+DTSTART:20270101T150000Z
+DTEND:20270101T230000Z
+SUMMARY:Stinky's New Year's PJ Day
+LOCATION:Stinky's Bait Shack\, 5994 W County Hwy 30A\, Dune Allen\, FL
+DESCRIPTION:Wear your New Year’s Day pajamas to Stinky’s Fish Camp for 
+ a free mimosa! See monthly music/event lineup below. Stinky’s Bait Shack
+  is a longtime favorite bar\, bait shop and hangout located next to Stinky
+ ’s Fish Camp restaurant on the west side of Scenic 30A in South Walton\,
+  Florida. The Bait Shack opens early for…\n\nTimes\, the live map and th
+ e app: https://30anow.github.io/e/c081116a-f092-4a6a-a6e3-982dddd4e2fc
+URL:https://30anow.github.io/e/c081116a-f092-4a6a-a6e3-982dddd4e2fc?s=cal
 END:VEVENT
 END:VCALENDAR

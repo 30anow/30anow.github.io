@@ -11,46 +11,66 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:10693e19-3403-4330-8298-472337820e03@30anow.github.io
-DTSTAMP:20261202T080218Z
+DTSTAMP:20261202T123114Z
 DTSTART:20261209T000000Z
 DTEND:20261209T030000Z
 SUMMARY:MECO
 LOCATION:Stinky's Bait Shack\, 5994 W County Hwy 30A\, Dune Allen\, FL
-DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/10
- 693e19-3403-4330-8298-472337820e03
+DESCRIPTION:Free\n\nLIVE at Stinky’s Bait Shack tonight from 6pm til 9pm!
+  Performance by MECO: Chris Alvarado\, Scott Rockwood\, Matt Miller & John
+  Reinlie. No cover! See live entertainment/event schedule below. Stinky’
+ s Bait Shack is a longtime favorite bar\, bait shop and hangout located ne
+ xt to Stinky’s Fish Camp restaurant on the west side of Scenic 30A…\n\
+ nTimes\, the live map and the app: https://30anow.github.io/e/10693e19-340
+ 3-4330-8298-472337820e03
 URL:https://30anow.github.io/e/10693e19-3403-4330-8298-472337820e03?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:b062b9db-f25a-4201-be6b-26f2fa6736df@30anow.github.io
-DTSTAMP:20261202T080218Z
+DTSTAMP:20261202T123114Z
 DTSTART:20261216T000000Z
 DTEND:20261216T030000Z
 SUMMARY:MECO
 LOCATION:Stinky's Bait Shack\, 5994 W County Hwy 30A\, Dune Allen\, FL
-DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/b0
- 62b9db-f25a-4201-be6b-26f2fa6736df
+DESCRIPTION:Free\n\nLIVE at Stinky’s Bait Shack tonight from 6pm til 9pm!
+  Performance by MECO: Chris Alvarado\, Scott Rockwood\, Matt Miller & John
+  Reinlie. No cover! See live entertainment/event schedule below. Stinky’
+ s Bait Shack is a longtime favorite bar\, bait shop and hangout located ne
+ xt to Stinky’s Fish Camp restaurant on the west side of Scenic 30A…\n\
+ nTimes\, the live map and the app: https://30anow.github.io/e/b062b9db-f25
+ a-4201-be6b-26f2fa6736df
 URL:https://30anow.github.io/e/b062b9db-f25a-4201-be6b-26f2fa6736df?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:a32fac4c-4b6d-483e-9080-91fceaa56e66@30anow.github.io
-DTSTAMP:20261202T080218Z
+DTSTAMP:20261202T123114Z
 DTSTART:20261223T000000Z
 DTEND:20261223T030000Z
 SUMMARY:MECO
 LOCATION:Stinky's Bait Shack\, 5994 W County Hwy 30A\, Dune Allen\, FL
-DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/a3
- 2fac4c-4b6d-483e-9080-91fceaa56e66
+DESCRIPTION:Free\n\nLIVE at Stinky’s Bait Shack tonight from 6pm til 9pm!
+  Performance by MECO: Chris Alvarado\, Scott Rockwood\, Matt Miller & John
+  Reinlie. No cover! See live entertainment/event schedule below. Stinky’
+ s Bait Shack is a longtime favorite bar\, bait shop and hangout located ne
+ xt to Stinky’s Fish Camp restaurant on the west side of Scenic 30A…\n\
+ nTimes\, the live map and the app: https://30anow.github.io/e/a32fac4c-4b6
+ d-483e-9080-91fceaa56e66
 URL:https://30anow.github.io/e/a32fac4c-4b6d-483e-9080-91fceaa56e66?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:08f6f603-93bc-47e8-a2e1-1c5a4992e920@30anow.github.io
-DTSTAMP:20261202T080218Z
+DTSTAMP:20261202T123114Z
 DTSTART:20261230T000000Z
 DTEND:20261230T030000Z
 SUMMARY:MECO
 LOCATION:Stinky's Bait Shack\, 5994 W County Hwy 30A\, Dune Allen\, FL
-DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/08
- f6f603-93bc-47e8-a2e1-1c5a4992e920
+DESCRIPTION:Free\n\nLIVE at Stinky’s Bait Shack tonight from 6pm til 9pm!
+  Performance by MECO: Chris Alvarado\, Scott Rockwood\, Matt Miller & John
+  Reinlie. No cover! See live entertainment/event schedule below. Stinky’
+ s Bait Shack is a longtime favorite bar\, bait shop and hangout located ne
+ xt to Stinky’s Fish Camp restaurant on the west side of Scenic 30A…\n\
+ nTimes\, the live map and the app: https://30anow.github.io/e/08f6f603-93b
+ c-47e8-a2e1-1c5a4992e920
 URL:https://30anow.github.io/e/08f6f603-93bc-47e8-a2e1-1c5a4992e920?s=cal
 END:VEVENT
 END:VCALENDAR
