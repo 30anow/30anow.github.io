@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:464ec739-fb13-42d3-aaaa-630586355298@30anow.github.io
-DTSTAMP:20261203T123943Z
+DTSTAMP:20261203T133117Z
 DTSTART:20261223T223000Z
 DTEND:20261224T000000Z
 SUMMARY:Cooking Demo for Owners & Rental Guests
@@ -25,5 +25,16 @@ DESCRIPTION:$25\n\nStep into the kitchen with the Alys Beach culinary team
  map and the app: https://30anow.github.io/e/464ec739-fb13-42d3-aaaa-630586
  355298
 URL:https://30anow.github.io/e/464ec739-fb13-42d3-aaaa-630586355298?s=cal
+END:VEVENT
+BEGIN:VEVENT
+UID:e10d9e0d-2f52-4d17-be28-0e4d0b012213@30anow.github.io
+DTSTAMP:20261203T133117Z
+DTSTART:20270101T180000Z
+DTEND:20270101T200000Z
+SUMMARY:Noon Year's Eve Party
+LOCATION:Alys Beach\, Santa Rosa Beach\, FL
+DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/e1
+ 0d9e0d-2f52-4d17-be28-0e4d0b012213
+URL:https://30anow.github.io/e/e10d9e0d-2f52-4d17-be28-0e4d0b012213?s=cal
 END:VEVENT
 END:VCALENDAR

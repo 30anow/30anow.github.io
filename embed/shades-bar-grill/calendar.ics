@@ -11,40 +11,45 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:7cad17f1-c8e7-4ab0-859a-ab6fa49665ca@30anow.github.io
-DTSTAMP:20261203T123943Z
+DTSTAMP:20261203T133117Z
 DTSTART:20261206T030000Z
 DTEND:20261206T050000Z
 SUMMARY:Ronni Kay (Prohibition Night Party w/ Saxophone Player)
 LOCATION:Shades Bar & Grill\, Inlet Beach\, Santa Rosa Beach\, FL
-DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/7c
- ad17f1-c8e7-4ab0-859a-ab6fa49665ca
+DESCRIPTION:Catch Ronni Kay live at 9pm!\n\nTimes\, the live map and the ap
+ p: https://30anow.github.io/e/7cad17f1-c8e7-4ab0-859a-ab6fa49665ca
 URL:https://30anow.github.io/e/7cad17f1-c8e7-4ab0-859a-ab6fa49665ca?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:c194d916-a600-4850-8140-9f53989399a5@30anow.github.io
-DTSTAMP:20261203T123943Z
+DTSTAMP:20261203T133117Z
 DTSTART:20261206T040000Z
 DTEND:20261206T060000Z
 SUMMARY:Roaring '20s Party
 LOCATION:Shades Bar & Grill\, Inlet Beach\, Santa Rosa Beach\, FL
-DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/c1
- 94d916-a600-4850-8140-9f53989399a5
+DESCRIPTION:Free\n\nA little fringe. A little sparkle. A whole lot of troub
+ le. We’re taking Shades back to the Roaring ’20s! Break out the flappe
+ r dresses\, pearls\, sharp suits and dancing shoes—this is your excuse t
+ o go all out.\nDJ 30A\nSaturday\, Dec. 5 | 10 p.m. to 1 a.m.\nNo cover\nGe
+ t your crew together\, dress like you’ve got an invitation to Gatsby’s
+  and let’s make a night of it!\n\nTimes\, the live map and the app: http
+ s://30anow.github.io/e/c194d916-a600-4850-8140-9f53989399a5
 URL:https://30anow.github.io/e/c194d916-a600-4850-8140-9f53989399a5?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:0691cd34-a141-40e1-8cca-6f3d0b33f4da@30anow.github.io
-DTSTAMP:20261203T123943Z
+DTSTAMP:20261203T133117Z
 DTSTART:20261210T010000Z
 DTEND:20261210T040000Z
 SUMMARY:Evan Barber
 LOCATION:Shades Bar & Grill\, Inlet Beach\, Santa Rosa Beach\, FL
-DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/06
- 91cd34-a141-40e1-8cca-6f3d0b33f4da
+DESCRIPTION:Catch Evan Barber live from 7-10pm!\n\nTimes\, the live map and
+  the app: https://30anow.github.io/e/0691cd34-a141-40e1-8cca-6f3d0b33f4da
 URL:https://30anow.github.io/e/0691cd34-a141-40e1-8cca-6f3d0b33f4da?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:5a770049-a1a1-4d8e-af10-1315a1d23ea8@30anow.github.io
-DTSTAMP:20261203T123943Z
+DTSTAMP:20261203T133117Z
 DTSTART:20261217T010000Z
 DTEND:20261217T040000Z
 SUMMARY:Jamah Terry
@@ -55,7 +60,7 @@ URL:https://30anow.github.io/e/5a770049-a1a1-4d8e-af10-1315a1d23ea8?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:3aa3a53a-6d04-455d-8b2b-c867f3e23a7e@30anow.github.io
-DTSTAMP:20261203T123943Z
+DTSTAMP:20261203T133117Z
 DTSTART:20261224T010000Z
 DTEND:20261224T040000Z
 SUMMARY:Ronni Kay
