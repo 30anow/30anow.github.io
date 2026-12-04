@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//30A Now//Calendar feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:The Perfect Pig - Seagrove Beach on 30A Now
+X-WR-CALDESC:Every event at The Perfect Pig - Seagrove Beach listed on 30A 
+ Now\, kept up to date: https://30anow.github.io/venues/the-perfect-pig-sea
+ grove-beach/
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:57c92421-b81a-46ee-a281-053543f55664@30anow.github.io
+DTSTAMP:20261204T155841Z
+DTSTART:20261221T140000Z
+DTEND:20261221T160000Z
+SUMMARY:Christmas To Go-Pre order
+LOCATION:The Perfect Pig - Seagrove Beach\, Seagrove\, Santa Rosa Beach\, F
+ L
+DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/57
+ c92421-b81a-46ee-a281-053543f55664
+URL:https://30anow.github.io/e/57c92421-b81a-46ee-a281-053543f55664?s=cal
+END:VEVENT
+BEGIN:VEVENT
+UID:70204c83-6b8f-44d9-95c7-290e21a14a91@30anow.github.io
+DTSTAMP:20261204T155841Z
+DTSTART:20261224T140000Z
+DTEND:20261224T160000Z
+SUMMARY:Christmas To Go-Pick up
+LOCATION:The Perfect Pig - Seagrove Beach\, Seagrove\, Santa Rosa Beach\, F
+ L
+DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/70
+ 204c83-6b8f-44d9-95c7-290e21a14a91
+URL:https://30anow.github.io/e/70204c83-6b8f-44d9-95c7-290e21a14a91?s=cal
+END:VEVENT
+END:VCALENDAR
