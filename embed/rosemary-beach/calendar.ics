@@ -10,24 +10,8 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:a6815571-c724-4633-a9fc-617226ff275e@30anow.github.io
-DTSTAMP:20261205T202507Z
-DTSTART:20261205T170000Z
-DTEND:20261205T230000Z
-SUMMARY:Rosemary Beach Holiday Tour of Homes
-LOCATION:Rosemary Beach\, Santa Rosa Beach\, FL
-DESCRIPTION:The 8th annual Rosemary Beach Holiday Tour of Homes takes place
-  Saturday\, December 5 from 11:00am til 5:00pm. Take a self-guided tour th
- rough six stunning\, beautifully decorated homes in the Rosemary Beach com
- munity. All proceeds benefit charitable partners Alaqua Animal Refuge and 
- Caring & Sharing of South Walton. Space is limited. Secure your spot today
- …\n\nTimes\, the live map and the app: https://30anow.github.io/e/a68155
- 71-c724-4633-a9fc-617226ff275e
-URL:https://30anow.github.io/e/a6815571-c724-4633-a9fc-617226ff275e?s=cal
-END:VEVENT
-BEGIN:VEVENT
 UID:9d5bdec0-b09d-4bb1-9a90-aec6604afa69@30anow.github.io
-DTSTAMP:20261205T202507Z
+DTSTAMP:20261206T005850Z
 DTSTART:20261206T163000Z
 DTEND:20261206T183000Z
 SUMMARY:Snow Much Fun at the Beach
