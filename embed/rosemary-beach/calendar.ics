@@ -9,4 +9,19 @@ X-WR-CALDESC:Every event at Rosemary Beach listed on 30A Now\, kept up to d
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:bebadf25-bbe8-4053-bab1-d1f928a02e84@30anow.github.io
+DTSTAMP:20261208T202323Z
+DTSTART:20270101T030000Z
+DTEND:20270101T050000Z
+SUMMARY:Rosemary Beach NYE Fireworks
+LOCATION:Rosemary Beach\, Santa Rosa Beach\, FL
+DESCRIPTION:Join the community of Rosemary Beach on Western Green on Thursd
+ ay\, December 31 for a New Year’s Eve fireworks display at 9:00pm. Bring
+  your family and friends\, find a spot on the green\, and look up as we li
+ ght up the sky to welcome 2027. It’s a festive way to celebrate together
+  and get the…\n\nTimes\, the live map and the app: https://30anow.github
+ .io/e/bebadf25-bbe8-4053-bab1-d1f928a02e84
+URL:https://30anow.github.io/e/bebadf25-bbe8-4053-bab1-d1f928a02e84?s=cal
+END:VEVENT
 END:VCALENDAR
