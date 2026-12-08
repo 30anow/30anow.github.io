@@ -10,8 +10,23 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
+UID:66e03533-105b-46bb-9378-70288c63793e@30anow.github.io
+DTSTAMP:20261208T193239Z
+DTSTART:20261213T020000Z
+DTEND:20261213T040000Z
+SUMMARY:The Pickled Pickers
+LOCATION:The Red Bar\, 70 Hotz Ave\, Grayton Beach\, FL
+DESCRIPTION:Free\n\nThe Red Bar is planning a special evening of music feat
+ uring The Pickled Pickers on Saturday December 12 at 8pm. Doors to open at
+  7pm. As always No cover charge. No dinners that night just rock ‘n’ r
+ oll. Come on out and celebrate with us. The Red Bar is closed until Dec 16
+  but opens…\n\nTimes\, the live map and the app: https://30anow.github.i
+ o/e/66e03533-105b-46bb-9378-70288c63793e
+URL:https://30anow.github.io/e/66e03533-105b-46bb-9378-70288c63793e?s=cal
+END:VEVENT
+BEGIN:VEVENT
 UID:d9e6eae5-57ab-445c-82ae-0e6427d2c46b@30anow.github.io
-DTSTAMP:20261208T163434Z
+DTSTAMP:20261208T193239Z
 DTSTART:20261213T230000Z
 DTEND:20261214T020000Z
 SUMMARY:The Pickled Pickers
@@ -25,7 +40,7 @@ URL:https://30anow.github.io/e/d9e6eae5-57ab-445c-82ae-0e6427d2c46b?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:ff2f35c4-fa27-4ea2-a0d0-0e63d70f9363@30anow.github.io
-DTSTAMP:20261208T163434Z
+DTSTAMP:20261208T193239Z
 DTSTART:20261220T230000Z
 DTEND:20261221T020000Z
 SUMMARY:The Pickled Pickers
@@ -36,7 +51,7 @@ URL:https://30anow.github.io/e/ff2f35c4-fa27-4ea2-a0d0-0e63d70f9363?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:ca706575-acf1-4b29-a498-3a937d370c16@30anow.github.io
-DTSTAMP:20261208T163434Z
+DTSTAMP:20261208T193239Z
 DTSTART:20261227T230000Z
 DTEND:20261228T020000Z
 SUMMARY:The Pickled Pickers
@@ -47,7 +62,7 @@ URL:https://30anow.github.io/e/ca706575-acf1-4b29-a498-3a937d370c16?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:2054c6a6-ee50-45b3-8296-612d45472b26@30anow.github.io
-DTSTAMP:20261208T163434Z
+DTSTAMP:20261208T193239Z
 DTSTART:20270103T230000Z
 DTEND:20270104T020000Z
 SUMMARY:The Pickled Pickers

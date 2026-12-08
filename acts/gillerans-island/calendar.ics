@@ -9,4 +9,20 @@ X-WR-CALDESC:Gilleran's Island's shows on 30A\, as 30A Now lists them\, kep
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:f173063a-a63a-4955-baf5-78b62140246e@30anow.github.io
+DTSTAMP:20261208T193239Z
+DTSTART:20261219T190000Z
+DTEND:20261219T220000Z
+SUMMARY:Gilleran's Island
+LOCATION:North Beach Social\, 24200 Hwy 331 S\, Santa Rosa Beach\, FL
+DESCRIPTION:Saturday afternoon is time for live music at North Beach Social
+  from 1-4pm. Spend the afternoon or evening with friends and family on the
+  bayside with live entertainment nightly. North Beach Social is a waterfro
+ nt restaurant and bar located at the foot of the 331 bridge on the Choctaw
+ hatchee Bay. A popular South Walton gathering…\n\nTimes\, the live map a
+ nd the app: https://30anow.github.io/e/f173063a-a63a-4955-baf5-78b62140246
+ e
+URL:https://30anow.github.io/e/f173063a-a63a-4955-baf5-78b62140246e?s=cal
+END:VEVENT
 END:VCALENDAR
