@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//30A Now//Calendar feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:The Picked Pickers on 30A
+X-WR-CALDESC:The Picked Pickers's shows on 30A\, as 30A Now lists them\, ke
+ pt up to date: https://30anow.github.io/acts/picked-pickers/
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:468545c2-8228-4113-b061-c6446bb33ffe@30anow.github.io
+DTSTAMP:20261210T142912Z
+DTSTART:20261213T230000Z
+DTEND:20261214T010000Z
+SUMMARY:The Picked Pickers
+LOCATION:AJ's Grayton Beach\, 63 DeFuniak St\, Grayton Beach\, FL
+DESCRIPTION:Enjoy Sunday Funday at AJ's Grayton Beach every Sunday with Sun
+ day Brunch\, Live Music\,  & Good Times in Grayton Beach! Live music at 1
+ 2PM with Christon Birge Duo\, followed by The Picked Pickers at 5PM.\n\nTi
+ mes\, the live map and the app: https://30anow.github.io/e/468545c2-8228-4
+ 113-b061-c6446bb33ffe
+URL:https://30anow.github.io/e/468545c2-8228-4113-b061-c6446bb33ffe?s=cal
+END:VEVENT
+BEGIN:VEVENT
+UID:dffbfaf0-dac4-4eb7-81d0-64d36628374d@30anow.github.io
+DTSTAMP:20261210T142912Z
+DTSTART:20261220T230000Z
+DTEND:20261221T010000Z
+SUMMARY:The Picked Pickers
+LOCATION:AJ's Grayton Beach\, 63 DeFuniak St\, Grayton Beach\, FL
+DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/df
+ fbfaf0-dac4-4eb7-81d0-64d36628374d
+URL:https://30anow.github.io/e/dffbfaf0-dac4-4eb7-81d0-64d36628374d?s=cal
+END:VEVENT
+BEGIN:VEVENT
+UID:2e092be8-38fe-4ae4-aa20-5d5cacc595b3@30anow.github.io
+DTSTAMP:20261210T142912Z
+DTSTART:20261227T230000Z
+DTEND:20261228T010000Z
+SUMMARY:The Picked Pickers
+LOCATION:AJ's Grayton Beach\, 63 DeFuniak St\, Grayton Beach\, FL
+DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/2e
+ 092be8-38fe-4ae4-aa20-5d5cacc595b3
+URL:https://30anow.github.io/e/2e092be8-38fe-4ae4-aa20-5d5cacc595b3?s=cal
+END:VEVENT
+END:VCALENDAR

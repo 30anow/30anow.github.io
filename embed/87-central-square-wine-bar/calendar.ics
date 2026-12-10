@@ -12,7 +12,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:36da8a91-bac6-47cb-a9a9-fadcffca25e4@30anow.github.io
-DTSTAMP:20261210T085926Z
+DTSTAMP:20261210T142912Z
 DTSTART:20261210T233000Z
 DTEND:20261211T013000Z
 SUMMARY:Paella with Chef Joyce
@@ -29,18 +29,24 @@ URL:https://30anow.github.io/e/36da8a91-bac6-47cb-a9a9-fadcffca25e4?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:f66fae70-eaa5-4754-ba43-6edea62585e0@30anow.github.io
-DTSTAMP:20261210T085926Z
+DTSTAMP:20261210T142912Z
 DTSTART:20261215T233000Z
 DTEND:20261216T013000Z
 SUMMARY:Paella with Chef Joyce
 LOCATION:87 Central Square Wine Bar\, Seaside\, Santa Rosa Beach\, FL
-DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/f6
- 6fae70-eaa5-4754-ba43-6edea62585e0
+DESCRIPTION:Orders Start: 5:30 PM CST\nService: 6:30 PM CST\nFirst come\, f
+ irst served. $30 per plate | $5 to add soft shell crab!\nChef Joyce learne
+ d her famous recipe while in Spain\, which she has continued to tweak over
+  the years to bring some panhandle flair. Her use of chorizo instead of pl
+ ain sausage adds a little extra spice kick\, so this dish is not for the f
+ aint of heart! North Beach Social customers ca…\n\nTimes\, the live map 
+ and the app: https://30anow.github.io/e/f66fae70-eaa5-4754-ba43-6edea62585
+ e0
 URL:https://30anow.github.io/e/f66fae70-eaa5-4754-ba43-6edea62585e0?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:57546d5c-b7f8-4a9f-9eb5-19bfa5271315@30anow.github.io
-DTSTAMP:20261210T085926Z
+DTSTAMP:20261210T142912Z
 DTSTART:20261217T233000Z
 DTEND:20261218T013000Z
 SUMMARY:Paella with Chef Joyce
@@ -51,7 +57,7 @@ URL:https://30anow.github.io/e/57546d5c-b7f8-4a9f-9eb5-19bfa5271315?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:c8921877-3ea1-4b6b-8424-cdbe137fbbba@30anow.github.io
-DTSTAMP:20261210T085926Z
+DTSTAMP:20261210T142912Z
 DTSTART:20261222T233000Z
 DTEND:20261223T013000Z
 SUMMARY:Paella with Chef Joyce
@@ -62,7 +68,7 @@ URL:https://30anow.github.io/e/c8921877-3ea1-4b6b-8424-cdbe137fbbba?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:cf9ea5f3-c93f-449c-bda4-d854bf5640ad@30anow.github.io
-DTSTAMP:20261210T085926Z
+DTSTAMP:20261210T142912Z
 DTSTART:20261224T233000Z
 DTEND:20261225T013000Z
 SUMMARY:Paella with Chef Joyce
@@ -73,7 +79,7 @@ URL:https://30anow.github.io/e/cf9ea5f3-c93f-449c-bda4-d854bf5640ad?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:0d416c1f-8471-4a3f-a900-98df6ca5128b@30anow.github.io
-DTSTAMP:20261210T085926Z
+DTSTAMP:20261210T142912Z
 DTSTART:20261229T233000Z
 DTEND:20261230T013000Z
 SUMMARY:Paella with Chef Joyce
@@ -84,7 +90,7 @@ URL:https://30anow.github.io/e/0d416c1f-8471-4a3f-a900-98df6ca5128b?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:8c3a7787-fe16-4a96-8b4d-f0b2cc2a043c@30anow.github.io
-DTSTAMP:20261210T085926Z
+DTSTAMP:20261210T142912Z
 DTSTART:20261231T233000Z
 DTEND:20270101T013000Z
 SUMMARY:Paella with Chef Joyce
