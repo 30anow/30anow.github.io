@@ -9,4 +9,20 @@ X-WR-CALDESC:Every event at Camp Helen State Park listed on 30A Now\, kept
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:23a08c80-8007-49d1-87bc-9de4db38a058@30anow.github.io
+DTSTAMP:20261211T000812Z
+DTSTART:20270110T000000Z
+DTEND:20270110T020000Z
+SUMMARY:Americana Concerts
+LOCATION:Camp Helen State Park\, Inlet Beach\, Santa Rosa Beach\, FL
+DESCRIPTION:$20 (from listing)\n\nAmericana Concerts in the Lodge at Camp H
+ elen State Park are back! The concert series will take place select Saturd
+ ays in January and February. There will be limited seats available for eac
+ h show. Doors open at 6pm and the music begins at 6:30pm. Tickets are $20
+  per show and seating is limited. Tickets will go on…\n\nTimes\, the liv
+ e map and the app: https://30anow.github.io/e/23a08c80-8007-49d1-87bc-9de4
+ db38a058
+URL:https://30anow.github.io/e/23a08c80-8007-49d1-87bc-9de4db38a058?s=cal
+END:VEVENT
 END:VCALENDAR

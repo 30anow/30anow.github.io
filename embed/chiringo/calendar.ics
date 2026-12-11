@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//30A Now//Calendar feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chiringo on 30A Now
+X-WR-CALDESC:Every event at Chiringo listed on 30A Now\, kept up to date: h
+ ttps://30anow.github.io/venues/chiringo/
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:ff58fb76-b8db-4a08-abfc-d3ab20c872a4@30anow.github.io
+DTSTAMP:20261211T000812Z
+DTSTART:20261215T230000Z
+DTEND:20261216T010000Z
+SUMMARY:30A AI Meetup
+LOCATION:Chiringo\, Grayton Beach\, Santa Rosa Beach\, FL
+DESCRIPTION:Free\n\nJoin the 30A AI Meetup\, a free and casual monthly gath
+ ering along 30A / South Walton for local business owners\, neighbors\, and
+  anyone curious about AI. No technical background needed and no sales pitc
+ h\, just conversation about AI at work and in everyday life. Bring a quest
+ ion\, a tool you're trying\, or just curiosity.\nDecember's meetup is Tues
+ day\, December 15\, 2026\, from 5 to 7 PM CT\, upstairs at…\n\nTimes\, t
+ he live map and the app: https://30anow.github.io/e/ff58fb76-b8db-4a08-abf
+ c-d3ab20c872a4
+URL:https://30anow.github.io/e/ff58fb76-b8db-4a08-abfc-d3ab20c872a4?s=cal
+END:VEVENT
+END:VCALENDAR
