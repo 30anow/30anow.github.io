@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//30A Now//Calendar feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Restaurant Paradis on 30A Now
+X-WR-CALDESC:Every event at Restaurant Paradis listed on 30A Now\, kept up 
+ to date: https://30anow.github.io/venues/restaurant-paradis/
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:c7dcef95-1458-43a7-83c1-1ff76d969ccc@30anow.github.io
+DTSTAMP:20261211T150246Z
+DTSTART:20270110T003000Z
+DTEND:20270110T033000Z
+SUMMARY:Restaurant Paradis Prohibition Repeal Dinner
+LOCATION:Restaurant Paradis\, Rosemary Beach\, Santa Rosa Beach\, FL
+DESCRIPTION:Restaurant Paradis is proud to present their 11th annual Prohib
+ ition Repeal Wine Dinner – a Gatsby\, Prohibition-era inspired evening o
+ n Saturday\, January 19\, 2027 from 6:30 til 9:30pm. Guests are encouraged
+  to dress in 1930s attire. Join for an evening of incredible food\, handcr
+ afted cocktails\, live entertainment\, and community as we raise a glass
+ —and critical…\n\nTimes\, the live map and the app: https://30anow.git
+ hub.io/e/c7dcef95-1458-43a7-83c1-1ff76d969ccc
+URL:https://30anow.github.io/e/c7dcef95-1458-43a7-83c1-1ff76d969ccc?s=cal
+END:VEVENT
+END:VCALENDAR
