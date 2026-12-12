@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:1466f835-8222-4232-b190-2a92d6b099c0@30anow.github.io
-DTSTAMP:20261212T104306Z
+DTSTAMP:20261212T144751Z
 DTSTART:20261215T191500Z
 DTEND:20261215T211500Z
 SUMMARY:Words on Wheels
@@ -22,23 +22,24 @@ URL:https://30anow.github.io/e/1466f835-8222-4232-b190-2a92d6b099c0?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:94834717-0c0e-4a34-8a85-59c85d950c5c@30anow.github.io
-DTSTAMP:20261212T104306Z
+DTSTAMP:20261212T144751Z
 DTSTART:20261216T000000Z
 DTEND:20261216T020000Z
 SUMMARY:Kids Night Out
 LOCATION:Watersound Town Center\, WaterSound\, Santa Rosa Beach\, FL
-DESCRIPTION:Kids’ Night Out is back at The Pavilion at Watersound Town Ce
- nter! Come out for evenings of family fun featuring activities\, music and
-  plenty of entertainment for the kids. From games and creative activities 
- to music and more\, there’s something to keep little ones smiling while 
- parents relax and enjoy the evening. Free & open…\n\nTimes\, the live ma
- p and the app: https://30anow.github.io/e/94834717-0c0e-4a34-8a85-59c85d95
- 0c5c
+DESCRIPTION:A little holiday cheer and a whole lot of family fun!\nJoin us 
+ for December’s Kids’ Night Out at The Pavilion at Watersound Town Cent
+ er!\nBring the little ones out for an evening filled with fun activities\,
+  music\, creativity and plenty of reasons to smile. It’s the perfect way
+  to spend a festive evening with family and friends before the holidays!\n
+ Tuesday\, December 15 | 6–8 PM The Pavilion at Water…\n\nTimes\, the l
+ ive map and the app: https://30anow.github.io/e/94834717-0c0e-4a34-8a85-59
+ c85d950c5c
 URL:https://30anow.github.io/e/94834717-0c0e-4a34-8a85-59c85d950c5c?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:f473cf03-7aee-46b8-845a-52406c090188@30anow.github.io
-DTSTAMP:20261212T104306Z
+DTSTAMP:20261212T144751Z
 DTSTART:20261217T220000Z
 DTEND:20261218T000000Z
 SUMMARY:Santa Claus
@@ -54,7 +55,7 @@ URL:https://30anow.github.io/e/f473cf03-7aee-46b8-845a-52406c090188?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:c4623a09-a17c-4f20-a5fb-25966eb45902@30anow.github.io
-DTSTAMP:20261212T104306Z
+DTSTAMP:20261212T144751Z
 DTSTART:20261222T191500Z
 DTEND:20261222T211500Z
 SUMMARY:Words on Wheels
@@ -65,7 +66,7 @@ URL:https://30anow.github.io/e/c4623a09-a17c-4f20-a5fb-25966eb45902?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:6021de1c-dc3e-40bd-bd4a-25628221ab62@30anow.github.io
-DTSTAMP:20261212T104306Z
+DTSTAMP:20261212T144751Z
 DTSTART:20261229T191500Z
 DTEND:20261229T211500Z
 SUMMARY:Words on Wheels

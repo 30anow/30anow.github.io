@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:5a770049-a1a1-4d8e-af10-1315a1d23ea8@30anow.github.io
-DTSTAMP:20261212T104306Z
+DTSTAMP:20261212T144751Z
 DTSTART:20261217T010000Z
 DTEND:20261217T040000Z
 SUMMARY:Jamah Terry
@@ -22,18 +22,21 @@ URL:https://30anow.github.io/e/5a770049-a1a1-4d8e-af10-1315a1d23ea8?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:1178e5ca-9840-4f8b-9ea2-fea84a173998@30anow.github.io
-DTSTAMP:20261212T104306Z
+DTSTAMP:20261212T144751Z
 DTSTART:20261218T160000Z
 DTEND:20261218T180000Z
 SUMMARY:New Year's Eve Party with DJ 30A
 LOCATION:Shades Bar & Grill\, Inlet Beach\, Santa Rosa Beach\, FL
-DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/11
- 78e5ca-9840-4f8b-9ea2-fea84a173998
+DESCRIPTION:Ring in 2027 at the best party in town! Shades is hosting a cou
+ ntdown to the new year\, and DJ 30A will join us for all the fun. Wear you
+ r best New Year's Eve attire\, grab a cold beverage from the bar and groov
+ e to the beat as we enter 2027!\n\nTimes\, the live map and the app: https
+ ://30anow.github.io/e/1178e5ca-9840-4f8b-9ea2-fea84a173998
 URL:https://30anow.github.io/e/1178e5ca-9840-4f8b-9ea2-fea84a173998?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:e02cb032-29dc-46e3-a17a-933eb7c97be3@30anow.github.io
-DTSTAMP:20261212T104306Z
+DTSTAMP:20261212T144751Z
 DTSTART:20261219T040000Z
 DTEND:20261219T060000Z
 SUMMARY:Ugly Christmas sweater party
@@ -44,7 +47,7 @@ URL:https://30anow.github.io/e/e02cb032-29dc-46e3-a17a-933eb7c97be3?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:3aa3a53a-6d04-455d-8b2b-c867f3e23a7e@30anow.github.io
-DTSTAMP:20261212T104306Z
+DTSTAMP:20261212T144751Z
 DTSTART:20261224T010000Z
 DTEND:20261224T040000Z
 SUMMARY:Ronni Kay
