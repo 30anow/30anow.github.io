@@ -10,24 +10,8 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:f33f99fe-5e80-4c32-b242-8a018f1a2ea5@30anow.github.io
-DTSTAMP:20261212T003011Z
-DTSTART:20261211T220000Z
-DTEND:20261212T010000Z
-SUMMARY:Harrison Prentice
-LOCATION:Pickle's Sandbar\, Seaside\, Santa Rosa Beach\, FL
-DESCRIPTION:Harrison Prentice LIVE at Pickle’s Sandbar on Friday\, Dec. 1
- 1 from 4-7PM. Located on the south side of Pickle’s and the pop-up dist
- rict\, Pickle’s Sandbar serves up hand-crafted cocktails\, high-end spi
- rits\, draft beer\, a beachy wine selection steps from the Gulf.  Sitting
-  on Hwy 30A in the heart of Seaside\, FL\, Pickle’s is an All-American b
- urger joint…\n\nTimes\, the live map and the app: https://30anow.github.
- io/e/f33f99fe-5e80-4c32-b242-8a018f1a2ea5
-URL:https://30anow.github.io/e/f33f99fe-5e80-4c32-b242-8a018f1a2ea5?s=cal
-END:VEVENT
-BEGIN:VEVENT
 UID:ec61fe73-6006-4011-9428-e627450461cf@30anow.github.io
-DTSTAMP:20261212T003011Z
+DTSTAMP:20261212T032646Z
 DTSTART:20261218T220000Z
 DTEND:20261219T010000Z
 SUMMARY:Harrison Prentice
