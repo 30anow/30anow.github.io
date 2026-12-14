@@ -11,22 +11,8 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:aa19bfdc-e159-46d1-b6ac-12f81f2ee185@30anow.github.io
-DTSTAMP:20261214T090643Z
-DTSTART:20261215T233000Z
-DTEND:20261216T003000Z
-SUMMARY:Run Club
-LOCATION:Idyll Hounds Brewing Company\, 845 Serenoa Rd\, Santa Rosa Beach\,
-  FL
-DESCRIPTION:Join us every Tuesday for Run Club at Idyll Hounds\nRun or walk
-  a 5K or mile\nParticipants earn $4 Beers after!\n\nTimes\, the live map a
- nd the app: https://30anow.github.io/e/aa19bfdc-e159-46d1-b6ac-12f81f2ee18
- 5
-URL:https://30anow.github.io/e/aa19bfdc-e159-46d1-b6ac-12f81f2ee185?s=cal
-END:VEVENT
-BEGIN:VEVENT
 UID:5bcedf1d-7afc-4ed0-8810-09311ae57c03@30anow.github.io
-DTSTAMP:20261214T090643Z
+DTSTAMP:20261214T140130Z
 DTSTART:20261217T000000Z
 DTEND:20261217T010000Z
 SUMMARY:TRIVIA
@@ -37,20 +23,20 @@ DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/5b
 URL:https://30anow.github.io/e/5bcedf1d-7afc-4ed0-8810-09311ae57c03?s=cal
 END:VEVENT
 BEGIN:VEVENT
-UID:9e7f1b77-7a0f-41d5-b5ca-f6e14b057738@30anow.github.io
-DTSTAMP:20261214T090643Z
-DTSTART:20261222T233000Z
-DTEND:20261223T003000Z
-SUMMARY:Run Club
+UID:88b570a4-cf2c-4271-81d6-cf1e188a98f1@30anow.github.io
+DTSTAMP:20261214T140130Z
+DTSTART:20261222T230000Z
+DTEND:20261223T030000Z
+SUMMARY:Ugly Sweater Party
 LOCATION:Idyll Hounds Brewing Company\, 845 Serenoa Rd\, Santa Rosa Beach\,
   FL
-DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/9e
- 7f1b77-7a0f-41d5-b5ca-f6e14b057738
-URL:https://30anow.github.io/e/9e7f1b77-7a0f-41d5-b5ca-f6e14b057738?s=cal
+DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/88
+ b570a4-cf2c-4271-81d6-cf1e188a98f1
+URL:https://30anow.github.io/e/88b570a4-cf2c-4271-81d6-cf1e188a98f1?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:2c054d25-6a89-4796-ae36-475074b1c005@30anow.github.io
-DTSTAMP:20261214T090643Z
+DTSTAMP:20261214T140130Z
 DTSTART:20261224T000000Z
 DTEND:20261224T010000Z
 SUMMARY:TRIVIA
@@ -59,17 +45,5 @@ LOCATION:Idyll Hounds Brewing Company\, 845 Serenoa Rd\, Santa Rosa Beach\,
 DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/2c
  054d25-6a89-4796-ae36-475074b1c005
 URL:https://30anow.github.io/e/2c054d25-6a89-4796-ae36-475074b1c005?s=cal
-END:VEVENT
-BEGIN:VEVENT
-UID:2025589d-f437-4d65-a508-eb61f0c1015d@30anow.github.io
-DTSTAMP:20261214T090643Z
-DTSTART:20261229T233000Z
-DTEND:20261230T003000Z
-SUMMARY:Run Club
-LOCATION:Idyll Hounds Brewing Company\, 845 Serenoa Rd\, Santa Rosa Beach\,
-  FL
-DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/20
- 25589d-f437-4d65-a508-eb61f0c1015d
-URL:https://30anow.github.io/e/2025589d-f437-4d65-a508-eb61f0c1015d?s=cal
 END:VEVENT
 END:VCALENDAR
