@@ -12,19 +12,24 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:88b570a4-cf2c-4271-81d6-cf1e188a98f1@30anow.github.io
-DTSTAMP:20261217T113648Z
+DTSTAMP:20261217T142149Z
 DTSTART:20261222T230000Z
 DTEND:20261223T030000Z
 SUMMARY:Ugly Sweater Party
 LOCATION:Idyll Hounds Brewing Company\, 845 Serenoa Rd\, Santa Rosa Beach\,
   FL
-DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/88
- b570a4-cf2c-4271-81d6-cf1e188a98f1
+DESCRIPTION:The countdown for our UGLY SWEATER PARTY is on!\nJoin us Tuesda
+ y\, December 22 5PM-9PM for plenty of laughs\, fun and of course local bee
+ r!\nThis year we have a live band scheduled & offering beer & food special
+ s!\nPrizes awarded to Most Creative\, Best Group and of course Ugliest.\nS
+ ave the date and see you there in all your holiday cheer!!\n\nTimes\, the 
+ live map and the app: https://30anow.github.io/e/88b570a4-cf2c-4271-81d6-c
+ f1e188a98f1
 URL:https://30anow.github.io/e/88b570a4-cf2c-4271-81d6-cf1e188a98f1?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:2c054d25-6a89-4796-ae36-475074b1c005@30anow.github.io
-DTSTAMP:20261217T113648Z
+DTSTAMP:20261217T142149Z
 DTSTART:20261224T000000Z
 DTEND:20261224T010000Z
 SUMMARY:TRIVIA
