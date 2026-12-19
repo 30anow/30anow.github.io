@@ -10,8 +10,23 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
+UID:f6b8efc5-04d6-44cf-b36e-5583beccf4a9@30anow.github.io
+DTSTAMP:20261219T201658Z
+DTSTART:20261219T180000Z
+DTEND:20261219T210000Z
+SUMMARY:S'mores with Santa
+LOCATION:Rosemary Beach\, Santa Rosa Beach\, FL
+DESCRIPTION:A little chocolate\, a toasted marshmallow\, and a visit with S
+ anta make for a magical afternoon in Rosemary Beach. Bring the family to S
+ ’mores with Santa in South Barrett Square on December 5\, 12\, or 19\, f
+ rom noon to 3pm. Come for the gooey s’mores\, let the little ones share 
+ their Christmas wishes with Santa\,…\n\nTimes\, the live map and the app
+ : https://30anow.github.io/e/f6b8efc5-04d6-44cf-b36e-5583beccf4a9
+URL:https://30anow.github.io/e/f6b8efc5-04d6-44cf-b36e-5583beccf4a9?s=cal
+END:VEVENT
+BEGIN:VEVENT
 UID:bebadf25-bbe8-4053-bab1-d1f928a02e84@30anow.github.io
-DTSTAMP:20261219T173909Z
+DTSTAMP:20261219T201658Z
 DTSTART:20270101T030000Z
 DTEND:20270101T050000Z
 SUMMARY:Rosemary Beach NYE Fireworks

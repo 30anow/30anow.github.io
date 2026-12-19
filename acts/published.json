@@ -112,7 +112,8 @@
   },
   {
     "slug": "jared-herzog",
-    "name": "Jared Herzog"
+    "name": "Jared Herzog",
+    "near": true
   },
   {
     "slug": "jim-couch",
