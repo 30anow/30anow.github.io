@@ -11,13 +11,17 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:637f5ce1-3780-40f8-b1e2-d76f04ceb05b@30anow.github.io
-DTSTAMP:20261219T104028Z
+DTSTAMP:20261219T131600Z
 DTSTART:20261225T230000Z
 DTEND:20261226T030000Z
 SUMMARY:Christmas Day Dinner
 LOCATION:Fish Out of Water\, 34 Goldenrod Cir\, WaterColor\, FL
-DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/63
- 7f5ce1-3780-40f8-b1e2-d76f04ceb05b
+DESCRIPTION:5–9 PM | Join us for a memorable Christmas Day dinner\, wher
+ e festive cheer meets exceptional cuisine. Enjoy chef-curated holiday feat
+ ures alongside our à la carte and kids’ menus\, offering something spec
+ ial for everyone in the family. Reservations are not accepted\; seating i
+ s offered on a first-come\, first-served basis.\n\nTimes\, the live map an
+ d the app: https://30anow.github.io/e/637f5ce1-3780-40f8-b1e2-d76f04ceb05b
 URL:https://30anow.github.io/e/637f5ce1-3780-40f8-b1e2-d76f04ceb05b?s=cal
 END:VEVENT
 END:VCALENDAR

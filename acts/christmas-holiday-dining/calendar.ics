@@ -12,24 +12,34 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:7dd9f29f-c3e1-4601-9a6e-8be30a3d1698@30anow.github.io
-DTSTAMP:20261219T104028Z
+DTSTAMP:20261219T131600Z
 DTSTART:20261224T220000Z
 DTEND:20261225T020000Z
 SUMMARY:Christmas Holiday Dining
 LOCATION:Havana Beach Bar & Grill\, 63 Main St\, Rosemary Beach\, FL
-DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/7d
- d9f29f-c3e1-4601-9a6e-8be30a3d1698
+DESCRIPTION:Thursday\, December 24 | 4–8 PM | Havana Beach Bar & GrillFri
+ day\, December 25 | 11 AM–7 PM | Havana Beach Bar & Grill\nCelebrate the
+  holidays with us and enjoy a festive three-course prix fixe menu\, crafte
+ d for the occasion.\nOur regular à la carte menu will not be available du
+ ring these seatings. Reservations are highly recommended\n\nTimes\, the li
+ ve map and the app: https://30anow.github.io/e/7dd9f29f-c3e1-4601-9a6e-8be
+ 30a3d1698
 URL:https://30anow.github.io/e/7dd9f29f-c3e1-4601-9a6e-8be30a3d1698?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:e0b410c2-215d-4b1b-81a0-5d4054172696@30anow.github.io
-DTSTAMP:20261219T104028Z
+DTSTAMP:20261219T131600Z
 DTSTART:20261225T170000Z
 DTEND:20261226T010000Z
 SUMMARY:Christmas Holiday Dining
 LOCATION:Havana Beach Bar & Grill\, 63 Main St\, Rosemary Beach\, FL
-DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/e0
- b410c2-215d-4b1b-81a0-5d4054172696
+DESCRIPTION:Thursday\, December 24 | 4–8 PM | Havana Beach Bar & GrillFri
+ day\, December 25 | 11 AM–7 PM | Havana Beach Bar & Grill\nCelebrate the
+  holidays with us and enjoy a festive three-course prix fixe menu\, crafte
+ d for the occasion.\nOur regular à la carte menu will not be available du
+ ring these seatings. Reservations are highly recommended\n\nTimes\, the li
+ ve map and the app: https://30anow.github.io/e/e0b410c2-215d-4b1b-81a0-5d4
+ 054172696
 URL:https://30anow.github.io/e/e0b410c2-215d-4b1b-81a0-5d4054172696?s=cal
 END:VEVENT
 END:VCALENDAR
