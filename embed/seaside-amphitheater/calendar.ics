@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:e6556ced-131d-4f89-9755-732cbad93e85@30anow.github.io
-DTSTAMP:20261220T104426Z
+DTSTAMP:20261220T131851Z
 DTSTART:20261223T220000Z
 DTEND:20261224T000000Z
 SUMMARY:Sounds of Seaside
@@ -26,7 +26,7 @@ URL:https://30anow.github.io/e/e6556ced-131d-4f89-9755-732cbad93e85?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:f2287f1d-d8f0-4a87-a4d8-9b52b5539659@30anow.github.io
-DTSTAMP:20261220T104426Z
+DTSTAMP:20261220T131851Z
 DTSTART:20261223T220000Z
 DTEND:20261224T000000Z
 SUMMARY:Max McCann
@@ -41,18 +41,24 @@ URL:https://30anow.github.io/e/f2287f1d-d8f0-4a87-a4d8-9b52b5539659?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:237f2505-64d7-4e14-b431-ffce14fb663b@30anow.github.io
-DTSTAMP:20261220T104426Z
+DTSTAMP:20261220T131851Z
 DTSTART:20261226T150000Z
 DTEND:20261226T190000Z
 SUMMARY:Farmers Market
 LOCATION:Seaside Amphitheater\, Seaside\, Santa Rosa Beach\, FL
-DESCRIPTION:Free\n\nTimes\, the live map and the app: https://30anow.github
- .io/e/237f2505-64d7-4e14-b431-ffce14fb663b
+DESCRIPTION:Free\n\nSeaside Farmers Market takes place in the Seaside Amphi
+ theater rain or shine! Market hours are Saturdays from 9AM - 1PM and Tue
+ sdays from 9AM - 1PM (June until July 30). Airstream Row is just next to t
+ he market as well as many shops\, restaurants and places to sit and watch 
+ the town go by.\nThe Seaside Farmers Market Hours:\nSaturday | 9AM - 1PM\
+ nTuesday (June until July 30) | 9AM - 1PM\nThe Seaside F…\n\nTimes\, the
+  live map and the app: https://30anow.github.io/e/237f2505-64d7-4e14-b431-
+ ffce14fb663b
 URL:https://30anow.github.io/e/237f2505-64d7-4e14-b431-ffce14fb663b?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:57556fed-ac8c-4f0c-88ad-90d17eb8e228@30anow.github.io
-DTSTAMP:20261220T104426Z
+DTSTAMP:20261220T131851Z
 DTSTART:20261230T220000Z
 DTEND:20261231T000000Z
 SUMMARY:Flow Tribe
@@ -63,7 +69,7 @@ URL:https://30anow.github.io/e/57556fed-ac8c-4f0c-88ad-90d17eb8e228?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:b5add073-ac65-4f20-b28c-5b8eb2b3ab48@30anow.github.io
-DTSTAMP:20261220T104426Z
+DTSTAMP:20261220T131851Z
 DTSTART:20261230T220000Z
 DTEND:20261231T000000Z
 SUMMARY:Sounds of Seaside
@@ -78,7 +84,7 @@ URL:https://30anow.github.io/e/b5add073-ac65-4f20-b28c-5b8eb2b3ab48?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:c4ef6f5c-139d-40fb-b211-a6dead8c533e@30anow.github.io
-DTSTAMP:20261220T104426Z
+DTSTAMP:20261220T131851Z
 DTSTART:20261231T220000Z
 DTEND:20270101T030000Z
 SUMMARY:Seaside New Year's Eve Celebration
