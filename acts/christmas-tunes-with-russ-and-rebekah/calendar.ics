@@ -11,21 +11,8 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:9784efc4-cb8c-40e0-beb7-d679254d969a@30anow.github.io
-DTSTAMP:20261220T234803Z
-DTSTART:20261220T233000Z
-DTEND:20261221T023000Z
-SUMMARY:Christmas Tunes with Russ and Rebekah
-LOCATION:Old Florida Fish House\, 33 Heron's Watch Way\, Seagrove Beach\, F
- L
-DESCRIPTION:Join us for a Christmas Tunes with Russ and Rebekah from 5:30-8
- :30pm!\n\nTimes\, the live map and the app: https://30anow.github.io/e/978
- 4efc4-cb8c-40e0-beb7-d679254d969a
-URL:https://30anow.github.io/e/9784efc4-cb8c-40e0-beb7-d679254d969a?s=cal
-END:VEVENT
-BEGIN:VEVENT
 UID:870f7d54-135c-460a-95bc-c51475151ca1@30anow.github.io
-DTSTAMP:20261220T234803Z
+DTSTAMP:20261221T094528Z
 DTSTART:20261223T233000Z
 DTEND:20261224T023000Z
 SUMMARY:Christmas Tunes with Russ and Rebekah
