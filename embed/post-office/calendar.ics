@@ -10,23 +10,8 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:708a34ae-2d9d-4787-a506-f77a8488d733@30anow.github.io
-DTSTAMP:20261222T123549Z
-DTSTART:20261222T140000Z
-DTEND:20261222T150000Z
-SUMMARY:Walking Club
-LOCATION:Post Office\, Seaside\, Santa Rosa Beach\, FL
-DESCRIPTION:Join us on Tuesday mornings for the SEASIDE® Walking Club! Thi
- s is a fun\, social way to stay active and is perfect for individuals of a
- ll fitness levels who enjoy walking at a comfortable pace\, whether you’
- re looking to improve your overall health\, get outside\, or simply meet n
- ew people.\n\nTimes\, the live map and the app: https://30anow.github.io/e
- /708a34ae-2d9d-4787-a506-f77a8488d733
-URL:https://30anow.github.io/e/708a34ae-2d9d-4787-a506-f77a8488d733?s=cal
-END:VEVENT
-BEGIN:VEVENT
 UID:eda2643b-23dd-4c42-b0a1-c933cf318bd9@30anow.github.io
-DTSTAMP:20261222T123549Z
+DTSTAMP:20261222T173505Z
 DTSTART:20261222T170000Z
 DTEND:20261222T190000Z
 SUMMARY:Emerald Coast Theatre Company Holiday Show
@@ -43,7 +28,7 @@ URL:https://30anow.github.io/e/eda2643b-23dd-4c42-b0a1-c933cf318bd9?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:922ad1b7-e7c8-47ba-9171-5047ea4799c9@30anow.github.io
-DTSTAMP:20261222T123549Z
+DTSTAMP:20261222T173505Z
 DTSTART:20261229T140000Z
 DTEND:20261229T150000Z
 SUMMARY:Walking Club
@@ -58,7 +43,7 @@ URL:https://30anow.github.io/e/922ad1b7-e7c8-47ba-9171-5047ea4799c9?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:946a5a5f-047c-4fbe-b550-a925667f2ece@30anow.github.io
-DTSTAMP:20261222T123549Z
+DTSTAMP:20261222T173505Z
 DTSTART:20270105T140000Z
 DTEND:20270105T150000Z
 SUMMARY:Walking Club
@@ -73,7 +58,7 @@ URL:https://30anow.github.io/e/946a5a5f-047c-4fbe-b550-a925667f2ece?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:21672672-fa51-4e45-9c2c-ef5a5c66b4f8@30anow.github.io
-DTSTAMP:20261222T123549Z
+DTSTAMP:20261222T173505Z
 DTSTART:20270112T140000Z
 DTEND:20270112T150000Z
 SUMMARY:Walking Club
@@ -88,7 +73,7 @@ URL:https://30anow.github.io/e/21672672-fa51-4e45-9c2c-ef5a5c66b4f8?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:d2644ae0-617f-4e5d-9f20-1b2b8efeff87@30anow.github.io
-DTSTAMP:20261222T123549Z
+DTSTAMP:20261222T173505Z
 DTSTART:20270119T140000Z
 DTEND:20270119T150000Z
 SUMMARY:Walking Club
