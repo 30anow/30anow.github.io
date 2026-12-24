@@ -10,25 +10,8 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:464ec739-fb13-42d3-aaaa-630586355298@30anow.github.io
-DTSTAMP:20261223T172452Z
-DTSTART:20261223T223000Z
-DTEND:20261224T000000Z
-SUMMARY:Cooking Demo for Owners & Rental Guests
-LOCATION:Alys Beach\, Santa Rosa Beach\, FL
-DESCRIPTION:$25\n\nStep into the kitchen with the Alys Beach culinary team 
- for a new monthly series of intimate cooking demonstrations at The Summerh
- ouse.\nArrive at 4:30 PM and enjoy cocktails available for purchase from t
- he bar before the demonstration begins at 4:45 PM. Guests will enjoy a tas
- ting of the featured preparations\, and each attendee will receive a recip
- e card to take home.\nLimited to 16 guests. Exclus…\n\nTimes\, the live 
- map and the app: https://30anow.github.io/e/464ec739-fb13-42d3-aaaa-630586
- 355298
-URL:https://30anow.github.io/e/464ec739-fb13-42d3-aaaa-630586355298?s=cal
-END:VEVENT
-BEGIN:VEVENT
 UID:52ac8414-5c78-4fb3-973a-0617bd523fc3@30anow.github.io
-DTSTAMP:20261223T172452Z
+DTSTAMP:20261224T004333Z
 DTSTART:20270106T150000Z
 DTEND:20270106T220000Z
 SUMMARY:Alys Beach Job Fair
