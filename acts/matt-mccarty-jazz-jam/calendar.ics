@@ -10,24 +10,8 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:368ee705-bb8f-455c-ad6d-7e726948b6ca@30anow.github.io
-DTSTAMP:20261224T004333Z
-DTSTART:20261224T000000Z
-DTEND:20261224T030000Z
-SUMMARY:Matt McCarty Jazz Jam
-LOCATION:North Beach Social\, 24200 Hwy 331 S\, Santa Rosa Beach\, FL
-DESCRIPTION:Matt McCarty & friends on stage at North Beach Social from 6-9p
- m. This jazz jam is an excellent place for experimentation\, meeting new m
- usicians and having a chill time on the beach on Wednesday nights. Spend t
- he afternoon or evening with friends and family on the bayside with live e
- ntertainment nightly. North Beach Social is a…\n\nTimes\, the live map 
- and the app: https://30anow.github.io/e/368ee705-bb8f-455c-ad6d-7e726948b6
- ca
-URL:https://30anow.github.io/e/368ee705-bb8f-455c-ad6d-7e726948b6ca?s=cal
-END:VEVENT
-BEGIN:VEVENT
 UID:3a0f5962-20a3-439b-ba9a-5d1aa42e3d73@30anow.github.io
-DTSTAMP:20261224T004333Z
+DTSTAMP:20261224T092850Z
 DTSTART:20261231T000000Z
 DTEND:20261231T030000Z
 SUMMARY:Matt McCarty Jazz Jam
