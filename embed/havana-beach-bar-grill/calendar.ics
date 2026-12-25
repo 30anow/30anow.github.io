@@ -10,39 +10,8 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:7dd9f29f-c3e1-4601-9a6e-8be30a3d1698@30anow.github.io
-DTSTAMP:20261225T003818Z
-DTSTART:20261224T220000Z
-DTEND:20261225T020000Z
-SUMMARY:Christmas Holiday Dining
-LOCATION:Havana Beach Bar & Grill\, 63 Main St\, Rosemary Beach\, FL
-DESCRIPTION:Thursday\, December 24 | 4–8 PM | Havana Beach Bar & GrillFri
- day\, December 25 | 11 AM–7 PM | Havana Beach Bar & Grill\nCelebrate the
-  holidays with us and enjoy a festive three-course prix fixe menu\, crafte
- d for the occasion.\nOur regular à la carte menu will not be available du
- ring these seatings. Reservations are highly recommended\n\nTimes\, the li
- ve map and the app: https://30anow.github.io/e/7dd9f29f-c3e1-4601-9a6e-8be
- 30a3d1698
-URL:https://30anow.github.io/e/7dd9f29f-c3e1-4601-9a6e-8be30a3d1698?s=cal
-END:VEVENT
-BEGIN:VEVENT
-UID:137ba4b9-5952-46e9-a6b6-810100f52996@30anow.github.io
-DTSTAMP:20261225T003818Z
-DTSTART:20261224T230000Z
-DTEND:20261225T010000Z
-SUMMARY:Michael Johnson
-LOCATION:Havana Beach Bar & Grill\, 63 Main St\, Rosemary Beach\, FL
-DESCRIPTION:Havana Beach Bar & Grill\, located in The Pearl at Rosemary Bea
- ch\, hosts live music Thursday thru Saturday from 5-7PM. Dine with some o
- f your favorite classics played live by Michael Johnson on the baby grand 
- piano in the main dining. Havana Beach Bar & Grill is inspired by Hemingwa
- y’s Cuba with all the nuances of…\n\nTimes\, the live map and the app:
-  https://30anow.github.io/e/137ba4b9-5952-46e9-a6b6-810100f52996
-URL:https://30anow.github.io/e/137ba4b9-5952-46e9-a6b6-810100f52996?s=cal
-END:VEVENT
-BEGIN:VEVENT
 UID:e0b410c2-215d-4b1b-81a0-5d4054172696@30anow.github.io
-DTSTAMP:20261225T003818Z
+DTSTAMP:20261225T093338Z
 DTSTART:20261225T170000Z
 DTEND:20261226T010000Z
 SUMMARY:Christmas Holiday Dining
@@ -58,7 +27,7 @@ URL:https://30anow.github.io/e/e0b410c2-215d-4b1b-81a0-5d4054172696?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:4ab489ad-0fc2-4fe4-9994-b7c488ee054b@30anow.github.io
-DTSTAMP:20261225T003818Z
+DTSTAMP:20261225T093338Z
 DTSTART:20261225T230000Z
 DTEND:20261226T010000Z
 SUMMARY:Michael Johnson
@@ -73,7 +42,7 @@ URL:https://30anow.github.io/e/4ab489ad-0fc2-4fe4-9994-b7c488ee054b?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:f2d00425-50f7-4eb9-a193-82a0c59f59d3@30anow.github.io
-DTSTAMP:20261225T003818Z
+DTSTAMP:20261225T093338Z
 DTSTART:20261226T230000Z
 DTEND:20261227T010000Z
 SUMMARY:Michael Johnson
@@ -88,7 +57,7 @@ URL:https://30anow.github.io/e/f2d00425-50f7-4eb9-a193-82a0c59f59d3?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:674e5662-298b-4575-8e58-52fe37a5a8cf@30anow.github.io
-DTSTAMP:20261225T003818Z
+DTSTAMP:20261225T093338Z
 DTSTART:20261231T230000Z
 DTEND:20270101T010000Z
 SUMMARY:New Year's Eve Dinner
@@ -99,7 +68,7 @@ URL:https://30anow.github.io/e/674e5662-298b-4575-8e58-52fe37a5a8cf?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:c87b09eb-6067-4f09-9e8f-4dcd134d9435@30anow.github.io
-DTSTAMP:20261225T003818Z
+DTSTAMP:20261225T093338Z
 DTSTART:20261231T230000Z
 DTEND:20270101T010000Z
 SUMMARY:Michael Johnson

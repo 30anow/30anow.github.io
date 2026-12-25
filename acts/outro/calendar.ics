@@ -9,16 +9,4 @@ X-WR-CALDESC:Outro's shows on 30A\, as 30A Now lists them\, kept up to date
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
-BEGIN:VEVENT
-UID:701a08cc-d1c1-47e2-8c1d-8e62188fff3e@30anow.github.io
-DTSTAMP:20261225T003818Z
-DTSTART:20261225T000000Z
-DTEND:20261225T030000Z
-SUMMARY:Outro
-LOCATION:Stinky's Bait Shack\, 5994 W County Hwy 30A\, Dune Allen\, FL
-DESCRIPTION:Catch Outro live from 6:00 PM - 9:00 PM!\n\nTimes\, the live ma
- p and the app: https://30anow.github.io/e/701a08cc-d1c1-47e2-8c1d-8e62188f
- ff3e
-URL:https://30anow.github.io/e/701a08cc-d1c1-47e2-8c1d-8e62188fff3e?s=cal
-END:VEVENT
 END:VCALENDAR
