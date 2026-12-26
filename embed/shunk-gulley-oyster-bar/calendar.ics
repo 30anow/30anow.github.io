@@ -11,46 +11,60 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:42f511e0-3dad-40df-9e17-7420f7975eeb@30anow.github.io
-DTSTAMP:20261226T162820Z
+DTSTAMP:20261226T182300Z
 DTSTART:20261230T220000Z
 DTEND:20261231T020000Z
 SUMMARY:Ronnie Presley
 LOCATION:Shunk Gulley Oyster Bar\, 1875 S County Hwy 393\, Gulf Place\, FL
-DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/42
- f511e0-3dad-40df-9e17-7420f7975eeb
+DESCRIPTION:Catch Ronnie Presley live from 4-8pm!\n\nTimes\, the live map a
+ nd the app: https://30anow.github.io/e/42f511e0-3dad-40df-9e17-7420f7975ee
+ b
 URL:https://30anow.github.io/e/42f511e0-3dad-40df-9e17-7420f7975eeb?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:23d60485-c577-48fc-958f-f06e052fab59@30anow.github.io
-DTSTAMP:20261226T162820Z
+DTSTAMP:20261226T182300Z
 DTSTART:20261231T220000Z
 DTEND:20270101T000000Z
-SUMMARY:Last Sunset of 2026
+SUMMARY:Toast to the Final Sunset of the Year at Shunk Gulley
 LOCATION:Shunk Gulley Oyster Bar\, 1875 S County Hwy 393\, Gulf Place\, FL
-DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/23
- d60485-c577-48fc-958f-f06e052fab59
+DESCRIPTION:Celebrate the final sunset of 2026 with a special New Year’s 
+ Eve toast at Shunk Gulley! Join us Thursday\, December 31\, from 4–6 PM 
+ on the upper deck for a memorable evening overlooking the water.\nEnjoy a 
+ complimentary glass of bubbles with the purchase of any entrée\, with one
+  complimentary glass per entrée. A non-alcoholic option will also be avai
+ lable so everyone can join the celebration!\nMake t…\n\nTimes\, the live
+  map and the app: https://30anow.github.io/e/23d60485-c577-48fc-958f-f06e0
+ 52fab59
 URL:https://30anow.github.io/e/23d60485-c577-48fc-958f-f06e052fab59?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:57153f7c-c9c7-4392-9e8a-d5ce3a5b757e@30anow.github.io
-DTSTAMP:20261226T162820Z
+DTSTAMP:20261226T182300Z
 DTSTART:20270101T170000Z
 DTEND:20270101T200000Z
 SUMMARY:South Walton Fire District Polar Bear Plunge 2027
 LOCATION:Shunk Gulley Oyster Bar\, 1875 S County Hwy 393\, Gulf Place\, FL
-DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/57
- 153f7c-c9c7-4392-9e8a-d5ce3a5b757e
+DESCRIPTION:$20 (from listing)\n\nKick off 2027 with the South Walton Fire 
+ District’s annual Polar Bear Plunge on New Year’s Day. Check in at Shu
+ nk Gulley Oyster Bar\, then head across Scenic Highway 30A to Ed Walline B
+ each Access for the plunge into the Gulf.\nSchedule\n11 a.m. – Check-in 
+ and towel pickup at Shunk Gulley Oyster Bar\nNoon – Family-friendly cost
+ ume contest\n1 p.m. – The official Polar Bear Plunge at Ed Walline Beach
+  Ac…\n\nTimes\, the live map and the app: https://30anow.github.io/e/571
+ 53f7c-c9c7-4392-9e8a-d5ce3a5b757e
 URL:https://30anow.github.io/e/57153f7c-c9c7-4392-9e8a-d5ce3a5b757e?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:1ee57c4d-e60e-4793-9747-5330b5c7e4f6@30anow.github.io
-DTSTAMP:20261226T162820Z
+DTSTAMP:20261226T182300Z
 DTSTART:20270101T220000Z
 DTEND:20270102T020000Z
 SUMMARY:Ronnie Presley
 LOCATION:Shunk Gulley Oyster Bar\, 1875 S County Hwy 393\, Gulf Place\, FL
-DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/1e
- e57c4d-e60e-4793-9747-5330b5c7e4f6
+DESCRIPTION:Catch Ronnie Presley live from 4-8pm!\n\nTimes\, the live map a
+ nd the app: https://30anow.github.io/e/1ee57c4d-e60e-4793-9747-5330b5c7e4f
+ 6
 URL:https://30anow.github.io/e/1ee57c4d-e60e-4793-9747-5330b5c7e4f6?s=cal
 END:VEVENT
 END:VCALENDAR

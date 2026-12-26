@@ -10,24 +10,8 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:254e197f-b0be-4ad8-a006-5f04c7c2d34a@30anow.github.io
-DTSTAMP:20261226T162820Z
-DTSTART:20261226T190000Z
-DTEND:20261226T210000Z
-SUMMARY:College Football on the Jumbotron
-LOCATION:The Big Chill 30A\, 20 Hub Lane\, Watersound Beach\, FL
-DESCRIPTION:Catch all the college football action on our 25′ Jumbotron!\n
- The featured games on the big screen will be shown here by Wednesday each 
- week.\nOther top games of the day will be on TVs under our covered pavilio
- n.  We also have 10 TVs across property where games are available on requ
- est on a first come basis.  Just ask a bartender or cashier to call a man
- ager for requests!\n\nTimes\, the live map and the app: https://30anow.git
- hub.io/e/254e197f-b0be-4ad8-a006-5f04c7c2d34a
-URL:https://30anow.github.io/e/254e197f-b0be-4ad8-a006-5f04c7c2d34a?s=cal
-END:VEVENT
-BEGIN:VEVENT
 UID:ce181ab8-1296-4ce4-825e-96a4b527d6a6@30anow.github.io
-DTSTAMP:20261226T162820Z
+DTSTAMP:20261226T182300Z
 DTSTART:20261227T180000Z
 DTEND:20261227T200000Z
 SUMMARY:NFL on the Jumbotron
@@ -44,57 +28,53 @@ URL:https://30anow.github.io/e/ce181ab8-1296-4ce4-825e-96a4b527d6a6?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:c1db4d00-cef3-4b6e-ac42-ac7d5f2b3a93@30anow.github.io
-DTSTAMP:20261226T162820Z
+DTSTAMP:20261226T182300Z
 DTSTART:20261229T010000Z
 DTEND:20261229T040000Z
 SUMMARY:NFL on the Jumbotron
 LOCATION:The Big Chill 30A\, 20 Hub Lane\, Watersound Beach\, FL
-DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/c1
- db4d00-cef3-4b6e-ac42-ac7d5f2b3a93
+DESCRIPTION:)\n🏈 NFL Watch Party📅 Every Monday | All Season Long\nT
+ here’s no better place to catch every play than The Big Chill! Join us 
+ every game day for wall-to-wall football action on our 25-foot Jumbotron\
+ , surrounded by multiple restaurants and bars serving up your game day fav
+ orites.\n🍔 Game Day Bites from Multiple Eateries🍻 Full-Service Bars
+  🎉 Fan-Friendly Atmosphere + Outdoor Viewing\nWhether you’r…\n\nTi
+ mes\, the live map and the app: https://30anow.github.io/e/c1db4d00-cef3-4
+ b6e-ac42-ac7d5f2b3a93
 URL:https://30anow.github.io/e/c1db4d00-cef3-4b6e-ac42-ac7d5f2b3a93?s=cal
 END:VEVENT
 BEGIN:VEVENT
-UID:d1dc7604-da04-41e3-8e53-3caed04495b3@30anow.github.io
-DTSTAMP:20261226T162820Z
-DTSTART:20261229T190000Z
-DTEND:20261229T210000Z
-SUMMARY:College Football on the Jumbotron
-LOCATION:The Big Chill 30A\, 20 Hub Lane\, Watersound Beach\, FL
-DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/d1
- dc7604-da04-41e3-8e53-3caed04495b3
-URL:https://30anow.github.io/e/d1dc7604-da04-41e3-8e53-3caed04495b3?s=cal
-END:VEVENT
-BEGIN:VEVENT
-UID:2f172512-9fca-43a1-9589-322f698b1b61@30anow.github.io
-DTSTAMP:20261226T162820Z
-DTSTART:20261230T163000Z
-DTEND:20261230T183000Z
-SUMMARY:College Football on the Jumbotron
-LOCATION:The Big Chill 30A\, 20 Hub Lane\, Watersound Beach\, FL
-DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/2f
- 172512-9fca-43a1-9589-322f698b1b61
-URL:https://30anow.github.io/e/2f172512-9fca-43a1-9589-322f698b1b61?s=cal
-END:VEVENT
-BEGIN:VEVENT
 UID:1e33893e-a883-438d-9452-846444049337@30anow.github.io
-DTSTAMP:20261226T162820Z
+DTSTAMP:20261226T182300Z
 DTSTART:20261231T170000Z
 DTEND:20261231T190000Z
 SUMMARY:NYE Celebration! College Football and Beach Ball Drop!
 LOCATION:The Big Chill 30A\, 20 Hub Lane\, Watersound Beach\, FL
-DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/1e
- 33893e-a883-438d-9452-846444049337
+DESCRIPTION:Join us as we ring in 2027 with a family friendly New Year’s 
+ Eve Celebration!\nWe’ll have something for the everyone in the family th
+ is year with college football bowl games on the Jumbotron\, an early NYE c
+ ountdown & beach ball drop!\n*The Beach Ball Drop will occur on stage w/ D
+ J Dan Davis during HALFTIME of the game that starts at 6:30pm!!  The exac
+ t timing of the countdown & ball drop will depen…\n\nTimes\, the live ma
+ p and the app: https://30anow.github.io/e/1e33893e-a883-438d-9452-84644404
+ 9337
 URL:https://30anow.github.io/e/1e33893e-a883-438d-9452-846444049337?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:bfa51388-a453-4f40-9b28-7df97836e662@30anow.github.io
-DTSTAMP:20261226T162820Z
+DTSTAMP:20261226T182300Z
 DTSTART:20270101T010000Z
 DTEND:20270101T040000Z
 SUMMARY:NFL on the Jumbotron
 LOCATION:The Big Chill 30A\, 20 Hub Lane\, Watersound Beach\, FL
-DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/bf
- a51388-a453-4f40-9b28-7df97836e662
+DESCRIPTION:)\n🏈 NFL Watch Party📅 Every Thursday | All Season Long\
+ nThere’s no better place to catch every play than The Big Chill! Join u
+ s every game day for wall-to-wall football action on our 25-foot Jumbotro
+ n\, surrounded by multiple restaurants and bars serving up your game day f
+ avorites.\n🍔 Game Day Bites from Multiple Eateries🍻 Full-Service Bar
+ s 🎉 Fan-Friendly Atmosphere + Outdoor Viewing\nWhether you…\n\nTimes
+ \, the live map and the app: https://30anow.github.io/e/bfa51388-a453-4f40
+ -9b28-7df97836e662
 URL:https://30anow.github.io/e/bfa51388-a453-4f40-9b28-7df97836e662?s=cal
 END:VEVENT
 END:VCALENDAR

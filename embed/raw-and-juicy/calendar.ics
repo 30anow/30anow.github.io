@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//30A Now//Calendar feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Raw and Juicy on 30A Now
+X-WR-CALDESC:Every event at Raw and Juicy listed on 30A Now\, kept up to da
+ te: https://30anow.github.io/venues/raw-and-juicy/
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:1bbf7518-9335-4fc7-8a01-f20faddf00e4@30anow.github.io
+DTSTAMP:20261226T182300Z
+DTSTART:20270115T233000Z
+DTEND:20270116T031500Z
+SUMMARY:30A Songwriters Festival: Mike\, Maya\, Garrison\, Tim\, Scott\, Wi
+ ll
+LOCATION:Raw and Juicy\, Alys Beach\, Santa Rosa Beach\, FL
+DESCRIPTION:The 30A Songwriters Festival will celebrate its 18th year with 
+ over 175 artists performing over the four-day MLK\, Jr. holiday weekend in
+  30+ venues ranging in capacities from 75 to 5\,000\, including six headli
+ ne performances at the main stage in Grand Boulevard’s Town Center in Mi
+ ramar Beach and a Friday afternoon headline performance at the Amphitheate
+ r in SEASIDE.…\n\nTimes\, the live map and the app: https://30anow.githu
+ b.io/e/1bbf7518-9335-4fc7-8a01-f20faddf00e4
+URL:https://30anow.github.io/e/1bbf7518-9335-4fc7-8a01-f20faddf00e4?s=cal
+END:VEVENT
+BEGIN:VEVENT
+UID:0ac36169-44b0-4d2b-aa3e-71f9303bd25a@30anow.github.io
+DTSTAMP:20261226T182300Z
+DTSTART:20270116T154500Z
+DTEND:20270116T174500Z
+SUMMARY:30A Songwriters Festival: Kaitlin\, Wyatt\, Sarah\, Jesse Lynn\, Sw
+ eet Petunia\, Pat\, Chris
+LOCATION:Raw and Juicy\, Alys Beach\, Santa Rosa Beach\, FL
+DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/0a
+ c36169-44b0-4d2b-aa3e-71f9303bd25a
+URL:https://30anow.github.io/e/0ac36169-44b0-4d2b-aa3e-71f9303bd25a?s=cal
+END:VEVENT
+BEGIN:VEVENT
+UID:c9f4a29c-0c05-450b-a2c5-32c557a51220@30anow.github.io
+DTSTAMP:20261226T182300Z
+DTSTART:20270117T154500Z
+DTEND:20270117T180000Z
+SUMMARY:30A Songwriters Festival: Caitlin\, The Shandies\, Sally\, Anna
+LOCATION:Raw and Juicy\, Alys Beach\, Santa Rosa Beach\, FL
+DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/c9
+ f4a29c-0c05-450b-a2c5-32c557a51220
+URL:https://30anow.github.io/e/c9f4a29c-0c05-450b-a2c5-32c557a51220?s=cal
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//30A Now//Calendar feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bud & Alleys on 30A Now
+X-WR-CALDESC:Every event at Bud & Alleys listed on 30A Now\, kept up to dat
+ e: https://30anow.github.io/venues/bud-alleys-2/
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:36614651-57dc-4b64-9a26-7cd7f0ad023e@30anow.github.io
+DTSTAMP:20261226T182300Z
+DTSTART:20270101T030000Z
+DTEND:20270101T063000Z
+SUMMARY:Bud & Alley's New Year's Eve Countdown 2027
+LOCATION:Bud & Alleys\, Seaside\, Santa Rosa Beach\, FL
+DESCRIPTION:There’s nothing quite like ringing in the New Year by the bea
+ ch. For 40 years\, Bud & Alley’s has been a gathering place for friends\
+ , family and generations of familiar faces in Seaside\, Florida. This New 
+ Year’s Eve\, we’re keeping the tradition going\, and we’d love for y
+ ou to be part of it. Join friends…\n\nTimes\, the live map and the app: 
+ https://30anow.github.io/e/36614651-57dc-4b64-9a26-7cd7f0ad023e
+URL:https://30anow.github.io/e/36614651-57dc-4b64-9a26-7cd7f0ad023e?s=cal
+END:VEVENT
+BEGIN:VEVENT
+UID:5ed25e63-2f6d-480a-80a4-9fb17bdf6318@30anow.github.io
+DTSTAMP:20261226T182300Z
+DTSTART:20270122T000000Z
+DTEND:20270122T020000Z
+SUMMARY:Bud & Alley's Bourbon Whiskey & Smoke
+LOCATION:Bud & Alleys\, Seaside\, Santa Rosa Beach\, FL
+DESCRIPTION:Calling all bourbon and whiskey enthusiasts! Join Bud & Alley
+ ’s on Thursday\, January 21 for the return of Bourbon\, Whiskey & Smoke 
+ in Seaside\, Florida. Spend the evening sampling over 20 premium whiskeys 
+ and bourbons\, including rare\, hard-to-find selections you don’t come a
+ cross every day. Enjoy live music throughout the evening\, take home some 
+ great…\n\nTimes\, the live map and the app: https://30anow.github.io/e/5
+ ed25e63-2f6d-480a-80a4-9fb17bdf6318
+URL:https://30anow.github.io/e/5ed25e63-2f6d-480a-80a4-9fb17bdf6318?s=cal
+END:VEVENT
+END:VCALENDAR

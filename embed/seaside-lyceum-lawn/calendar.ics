@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//30A Now//Calendar feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Seaside Lyceum Lawn on 30A Now
+X-WR-CALDESC:Every event at Seaside Lyceum Lawn listed on 30A Now\, kept up
+  to date: https://30anow.github.io/venues/seaside-lyceum-lawn/
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:048d1ef4-a012-4247-97a8-9d61f89abec7@30anow.github.io
+DTSTAMP:20261226T182300Z
+DTSTART:20270115T233000Z
+DTEND:20270116T040000Z
+SUMMARY:30A Songwriters Festival: Kaitlin\, Shannon\, Langhorne\, Lilly\, K
+ T Tunstall
+LOCATION:Seaside Lyceum Lawn\, Seaside\, Santa Rosa Beach\, FL
+DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/04
+ 8d1ef4-a012-4247-97a8-9d61f89abec7
+URL:https://30anow.github.io/e/048d1ef4-a012-4247-97a8-9d61f89abec7?s=cal
+END:VEVENT
+BEGIN:VEVENT
+UID:6383f531-b3b8-4f70-9304-8219138d5790@30anow.github.io
+DTSTAMP:20261226T182300Z
+DTSTART:20270117T000000Z
+DTEND:20270117T043000Z
+SUMMARY:30A Songwriters Festival: Amy\, Don\, Kevn\, Elizabeth\, Shawn\, SG
+  Goodman
+LOCATION:Seaside Lyceum Lawn\, Seaside\, Santa Rosa Beach\, FL
+DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/63
+ 83f531-b3b8-4f70-9304-8219138d5790
+URL:https://30anow.github.io/e/6383f531-b3b8-4f70-9304-8219138d5790?s=cal
+END:VEVENT
+END:VCALENDAR

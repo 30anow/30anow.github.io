@@ -9,4 +9,43 @@ X-WR-CALDESC:Every event at Fish Out of Water listed on 30A Now\, kept up t
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:88beb9ba-d76c-46d4-b4a0-65f69440ca5d@30anow.github.io
+DTSTAMP:20261226T182300Z
+DTSTART:20270115T233000Z
+DTEND:20270116T034500Z
+SUMMARY:30A Songwriters Festival: Chatham Rabbits\, Bradley Cole\, James\, 
+ Chuck\, Tommy
+LOCATION:Fish Out of Water\, 34 Goldenrod Cir\, WaterColor\, FL
+DESCRIPTION:The 30A Songwriters Festival will celebrate its 18th year with 
+ over 175 artists performing over the four-day MLK\, Jr. holiday weekend in
+  30+ venues ranging in capacities from 75 to 5\,000\, including six headli
+ ne performances at the main stage in Grand Boulevard’s Town Center in Mi
+ ramar Beach and a Friday afternoon headline performance at the Amphitheate
+ r in SEASIDE.…\n\nTimes\, the live map and the app: https://30anow.githu
+ b.io/e/88beb9ba-d76c-46d4-b4a0-65f69440ca5d
+URL:https://30anow.github.io/e/88beb9ba-d76c-46d4-b4a0-65f69440ca5d?s=cal
+END:VEVENT
+BEGIN:VEVENT
+UID:ad0e615c-5aef-4477-9ee6-f3d245dfd3e7@30anow.github.io
+DTSTAMP:20261226T182300Z
+DTSTART:20270117T000000Z
+DTEND:20270117T044500Z
+SUMMARY:30A Songwriters Festival: Lisa\, Brian\, Caitlin\, KT
+LOCATION:Fish Out of Water\, 34 Goldenrod Cir\, WaterColor\, FL
+DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/ad
+ 0e615c-5aef-4477-9ee6-f3d245dfd3e7
+URL:https://30anow.github.io/e/ad0e615c-5aef-4477-9ee6-f3d245dfd3e7?s=cal
+END:VEVENT
+BEGIN:VEVENT
+UID:4dadb3af-ca7c-4917-904d-9b8aceb5816a@30anow.github.io
+DTSTAMP:20261226T182300Z
+DTSTART:20270118T000000Z
+DTEND:20270118T030000Z
+SUMMARY:30A Songwriters Festival: Mary\, Jaimee\, Steve
+LOCATION:Fish Out of Water\, 34 Goldenrod Cir\, WaterColor\, FL
+DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/4d
+ adb3af-ca7c-4917-904d-9b8aceb5816a
+URL:https://30anow.github.io/e/4dadb3af-ca7c-4917-904d-9b8aceb5816a?s=cal
+END:VEVENT
 END:VCALENDAR

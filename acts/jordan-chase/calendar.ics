@@ -9,4 +9,28 @@ X-WR-CALDESC:Jordan Chase's shows on 30A\, as 30A Now lists them\, kept up
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:52b06b90-cf3c-4b03-b371-aefcb26901ee@30anow.github.io
+DTSTAMP:20261226T182300Z
+DTSTART:20261230T153000Z
+DTEND:20261230T183000Z
+SUMMARY:Jordan Chase
+LOCATION:Crackings\, 51 Uptown Grayton Cir\, Grayton Beach\, FL
+DESCRIPTION:Catch Jordan Chase live from 9:30 AM - 12:30 PM!\n\nTimes\, the
+  live map and the app: https://30anow.github.io/e/52b06b90-cf3c-4b03-b371-
+ aefcb26901ee
+URL:https://30anow.github.io/e/52b06b90-cf3c-4b03-b371-aefcb26901ee?s=cal
+END:VEVENT
+BEGIN:VEVENT
+UID:bab05953-ffc8-4ea0-a92d-f6b78e2b0abf@30anow.github.io
+DTSTAMP:20261226T182300Z
+DTSTART:20270101T153000Z
+DTEND:20270101T183000Z
+SUMMARY:Jordan Chase
+LOCATION:Crackings\, 51 Uptown Grayton Cir\, Grayton Beach\, FL
+DESCRIPTION:Catch Jordan Chase live from 9:30 AM - 12:30 PM!\n\nTimes\, the
+  live map and the app: https://30anow.github.io/e/bab05953-ffc8-4ea0-a92d-
+ f6b78e2b0abf
+URL:https://30anow.github.io/e/bab05953-ffc8-4ea0-a92d-f6b78e2b0abf?s=cal
+END:VEVENT
 END:VCALENDAR

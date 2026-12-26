@@ -9,6 +9,10 @@
     "name": "Alex Napier"
   },
   {
+    "slug": "americana-concerts",
+    "name": "Americana Concerts"
+  },
+  {
     "slug": "amy-winehouse",
     "name": "Amy Winehouse"
   },
@@ -112,8 +116,7 @@
   },
   {
     "slug": "jared-herzog",
-    "name": "Jared Herzog",
-    "near": true
+    "name": "Jared Herzog"
   },
   {
     "slug": "jim-couch",
@@ -137,7 +140,7 @@
   },
   {
     "slug": "laura-lane",
-    "name": "LAURA LANE"
+    "name": "Laura Lane"
   },
   {
     "slug": "low-tide-junction",

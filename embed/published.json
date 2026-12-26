@@ -32,8 +32,16 @@
     "name": "Boggy Boys Seagrove"
   },
   {
+    "slug": "bud-alleys",
+    "name": "Bud & Alley's"
+  },
+  {
     "slug": "cafe-thirty-a",
     "name": "Café Thirty-A"
+  },
+  {
+    "slug": "caliza",
+    "name": "Caliza"
   },
   {
     "slug": "caliza-pool",
@@ -150,6 +158,10 @@
   {
     "slug": "post-office",
     "name": "Post Office"
+  },
+  {
+    "slug": "raw-and-juicy",
+    "name": "Raw and Juicy"
   },
   {
     "slug": "red-fish-taco",
@@ -286,6 +298,10 @@
   {
     "slug": "watercolor-inn-resort",
     "name": "WaterColor Inn & Resort"
+  },
+  {
+    "slug": "watercolor-marina-park",
+    "name": "WaterColor Marina Park"
   },
   {
     "slug": "watercolor-store",

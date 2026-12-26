@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:4a2b2522-75b3-427f-b0d7-11a427f4ec70@30anow.github.io
-DTSTAMP:20261226T162820Z
+DTSTAMP:20261226T182300Z
 DTSTART:20261227T000000Z
 DTEND:20261227T033000Z
 SUMMARY:Weston Hine
@@ -23,7 +23,7 @@ URL:https://30anow.github.io/e/4a2b2522-75b3-427f-b0d7-11a427f4ec70?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:10fc7cd2-3cbc-4e75-a472-cb05f8c205d0@30anow.github.io
-DTSTAMP:20261226T162820Z
+DTSTAMP:20261226T182300Z
 DTSTART:20261227T150000Z
 DTEND:20261227T190000Z
 SUMMARY:Peddlers Pavilion Farmers Market
@@ -39,40 +39,43 @@ URL:https://30anow.github.io/e/10fc7cd2-3cbc-4e75-a472-cb05f8c205d0?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:ef3d543b-7d8a-4f38-9669-84bed93d0140@30anow.github.io
-DTSTAMP:20261226T162820Z
+DTSTAMP:20261226T182300Z
 DTSTART:20261229T000000Z
 DTEND:20261229T033000Z
 SUMMARY:Tanner Gray
 LOCATION:Peddlers Pavilion\, Rosemary Beach\, Santa Rosa Beach\, FL
-DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/ef
- 3d543b-7d8a-4f38-9669-84bed93d0140
+DESCRIPTION:Catch Tanner Gray live from 6:00 PM to 9:30 PM!\n\nTimes\, the 
+ live map and the app: https://30anow.github.io/e/ef3d543b-7d8a-4f38-9669-8
+ 4bed93d0140
 URL:https://30anow.github.io/e/ef3d543b-7d8a-4f38-9669-84bed93d0140?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:81d4f5fc-48ba-4964-9060-41bba36886d9@30anow.github.io
-DTSTAMP:20261226T162820Z
+DTSTAMP:20261226T182300Z
 DTSTART:20261230T000000Z
 DTEND:20261230T033000Z
 SUMMARY:Tanner Gray
 LOCATION:Peddlers Pavilion\, Rosemary Beach\, Santa Rosa Beach\, FL
-DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/81
- d4f5fc-48ba-4964-9060-41bba36886d9
+DESCRIPTION:Catch Tanner Gray live from 6:00 PM to 9:30 PM!\n\nTimes\, the 
+ live map and the app: https://30anow.github.io/e/81d4f5fc-48ba-4964-9060-4
+ 1bba36886d9
 URL:https://30anow.github.io/e/81d4f5fc-48ba-4964-9060-41bba36886d9?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:809ecd88-a600-4bf9-9fb7-e9381d4e11cf@30anow.github.io
-DTSTAMP:20261226T162820Z
+DTSTAMP:20261226T182300Z
 DTSTART:20261231T000000Z
 DTEND:20261231T033000Z
 SUMMARY:Tanner Gray
 LOCATION:Peddlers Pavilion\, Rosemary Beach\, Santa Rosa Beach\, FL
-DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/80
- 9ecd88-a600-4bf9-9fb7-e9381d4e11cf
+DESCRIPTION:Catch Tanner Gray live from 6:00 PM to 9:30 PM!\n\nTimes\, the 
+ live map and the app: https://30anow.github.io/e/809ecd88-a600-4bf9-9fb7-e
+ 9381d4e11cf
 URL:https://30anow.github.io/e/809ecd88-a600-4bf9-9fb7-e9381d4e11cf?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:868c0f68-574a-4fb1-986c-3b29a6161c93@30anow.github.io
-DTSTAMP:20261226T162820Z
+DTSTAMP:20261226T182300Z
 DTSTART:20270103T150000Z
 DTEND:20270103T190000Z
 SUMMARY:Peddlers Pavilion Farmers Market
@@ -88,7 +91,7 @@ URL:https://30anow.github.io/e/868c0f68-574a-4fb1-986c-3b29a6161c93?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:c345457c-88a5-4bb6-8800-8b756b03d94f@30anow.github.io
-DTSTAMP:20261226T162820Z
+DTSTAMP:20261226T182300Z
 DTSTART:20270110T150000Z
 DTEND:20270110T190000Z
 SUMMARY:Peddlers Pavilion Farmers Market
@@ -103,8 +106,35 @@ DESCRIPTION:Free\n\nGrab a friend and enjoy your morning coffee at Peddlers
 URL:https://30anow.github.io/e/c345457c-88a5-4bb6-8800-8b756b03d94f?s=cal
 END:VEVENT
 BEGIN:VEVENT
+UID:398bc697-ac5e-453a-a515-dc78a2fcc885@30anow.github.io
+DTSTAMP:20261226T182300Z
+DTSTART:20270115T160000Z
+DTEND:20270115T180000Z
+SUMMARY:30A Songwriters Festival: David\, Anna\, Pritchett\, Lennon\, Wyatt
+LOCATION:Peddlers Pavilion\, Rosemary Beach\, Santa Rosa Beach\, FL
+DESCRIPTION:The 30A Songwriters Festival will celebrate its 18th year with 
+ over 175 artists performing over the four-day MLK\, Jr. holiday weekend in
+  30+ venues ranging in capacities from 75 to 5\,000\, including six headli
+ ne performances at the main stage in Grand Boulevard’s Town Center in Mi
+ ramar Beach and a Friday afternoon headline performance at the Amphitheate
+ r in SEASIDE.…\n\nTimes\, the live map and the app: https://30anow.githu
+ b.io/e/398bc697-ac5e-453a-a515-dc78a2fcc885
+URL:https://30anow.github.io/e/398bc697-ac5e-453a-a515-dc78a2fcc885?s=cal
+END:VEVENT
+BEGIN:VEVENT
+UID:37701057-99b3-473f-863f-5ec4f56eb93f@30anow.github.io
+DTSTAMP:20261226T182300Z
+DTSTART:20270116T160000Z
+DTEND:20270116T180000Z
+SUMMARY:30A Songwriters Festival: The Mosleys\, Ruby\, The Shandies\, Gage
+LOCATION:Peddlers Pavilion\, Rosemary Beach\, Santa Rosa Beach\, FL
+DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/37
+ 701057-99b3-473f-863f-5ec4f56eb93f
+URL:https://30anow.github.io/e/37701057-99b3-473f-863f-5ec4f56eb93f?s=cal
+END:VEVENT
+BEGIN:VEVENT
 UID:51cf64b3-3353-4e8a-8d89-bd67548d1b43@30anow.github.io
-DTSTAMP:20261226T162820Z
+DTSTAMP:20261226T182300Z
 DTSTART:20270117T150000Z
 DTEND:20270117T190000Z
 SUMMARY:Peddlers Pavilion Farmers Market
@@ -117,5 +147,32 @@ DESCRIPTION:Free\n\nGrab a friend and enjoy your morning coffee at Peddlers
  age…\n\nTimes\, the live map and the app: https://30anow.github.io/e/51c
  f64b3-3353-4e8a-8d89-bd67548d1b43
 URL:https://30anow.github.io/e/51cf64b3-3353-4e8a-8d89-bd67548d1b43?s=cal
+END:VEVENT
+BEGIN:VEVENT
+UID:59f0f152-6225-4267-89f0-752a5eadb61d@30anow.github.io
+DTSTAMP:20261226T182300Z
+DTSTART:20270117T160000Z
+DTEND:20270117T180000Z
+SUMMARY:30A Songwriters Festival: Mike\, Becky\, Wyatt\, Caroline
+LOCATION:Peddlers Pavilion\, Rosemary Beach\, Santa Rosa Beach\, FL
+DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/59
+ f0f152-6225-4267-89f0-752a5eadb61d
+URL:https://30anow.github.io/e/59f0f152-6225-4267-89f0-752a5eadb61d?s=cal
+END:VEVENT
+BEGIN:VEVENT
+UID:f4301504-6be3-4c79-aa3d-f767eec50888@30anow.github.io
+DTSTAMP:20261226T182300Z
+DTSTART:20270124T150000Z
+DTEND:20270124T190000Z
+SUMMARY:Peddlers Pavilion Farmers Market
+LOCATION:Peddlers Pavilion\, Rosemary Beach\, Santa Rosa Beach\, FL
+DESCRIPTION:Free\n\nGrab a friend and enjoy your morning coffee at Peddlers
+  Pavilion Farmers Market on Sundays from 9:00am to 1:00pm. The open-air ma
+ rket is located at Peddlers Pavilion in Seacrest Beach and features fresh 
+ produce\, prepared foods\, seafood\, fresh flowers\, and products from man
+ y amazing local small businesses! Enjoy live music and grab an adult bever
+ age…\n\nTimes\, the live map and the app: https://30anow.github.io/e/f43
+ 01504-6be3-4c79-aa3d-f767eec50888
+URL:https://30anow.github.io/e/f4301504-6be3-4c79-aa3d-f767eec50888?s=cal
 END:VEVENT
 END:VCALENDAR

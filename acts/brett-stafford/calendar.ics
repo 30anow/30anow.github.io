@@ -11,17 +11,14 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:795de45c-6510-42e2-a349-4443e7d4beb9@30anow.github.io
-DTSTAMP:20261226T162820Z
+DTSTAMP:20261226T182300Z
 DTSTART:20261229T003000Z
 DTEND:20261229T033000Z
 SUMMARY:Brett Stafford
 LOCATION:Red Fish Taco\, 2052 W County Hwy 30A\, Blue Mountain Beach\, FL
-DESCRIPTION:Brett Stafford on stage tonight in the Garden Room at Red Fish 
- Taco from 6:30-9pm. Live music is central to Red Fish Taco’s festive atm
- osphere featuring local and visiting musicians performing in the outdoor c
- overed Garden Room. See the lineup of performances coming up this month. R
- ed Fish Taco is located in the heart of…\n\nTimes\, the live map and the
-  app: https://30anow.github.io/e/795de45c-6510-42e2-a349-4443e7d4beb9
+DESCRIPTION:Catch Brett Stafford live from 6:30 PM - 9:30 PM!\n\nTimes\, th
+ e live map and the app: https://30anow.github.io/e/795de45c-6510-42e2-a349
+ -4443e7d4beb9
 URL:https://30anow.github.io/e/795de45c-6510-42e2-a349-4443e7d4beb9?s=cal
 END:VEVENT
 END:VCALENDAR

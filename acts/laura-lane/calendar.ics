@@ -3,10 +3,34 @@ VERSION:2.0
 PRODID:-//30A Now//Calendar feed//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:LAURA LANE on 30A
-X-WR-CALDESC:LAURA LANE's shows on 30A\, as 30A Now lists them\, kept up to
+X-WR-CALNAME:Laura Lane on 30A
+X-WR-CALDESC:Laura Lane's shows on 30A\, as 30A Now lists them\, kept up to
   date: https://30anow.github.io/acts/laura-lane/
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:450164e8-c124-45c7-afad-47de3b9f4fac@30anow.github.io
+DTSTAMP:20261226T182300Z
+DTSTART:20261229T153000Z
+DTEND:20261229T183000Z
+SUMMARY:Laura Lane
+LOCATION:Crackings\, 51 Uptown Grayton Cir\, Grayton Beach\, FL
+DESCRIPTION:Catch Laura Lane live from 9:30 AM - 12:30 PM!\n\nTimes\, the l
+ ive map and the app: https://30anow.github.io/e/450164e8-c124-45c7-afad-47
+ de3b9f4fac
+URL:https://30anow.github.io/e/450164e8-c124-45c7-afad-47de3b9f4fac?s=cal
+END:VEVENT
+BEGIN:VEVENT
+UID:cf636211-07a3-4603-a627-68e974531144@30anow.github.io
+DTSTAMP:20261226T182300Z
+DTSTART:20270103T153000Z
+DTEND:20270103T183000Z
+SUMMARY:Laura Lane
+LOCATION:Crackings\, 51 Uptown Grayton Cir\, Grayton Beach\, FL
+DESCRIPTION:Catch Laura Lane live from 9:30 AM - 12:30 PM!\n\nTimes\, the l
+ ive map and the app: https://30anow.github.io/e/cf636211-07a3-4603-a627-68
+ e974531144
+URL:https://30anow.github.io/e/cf636211-07a3-4603-a627-68e974531144?s=cal
+END:VEVENT
 END:VCALENDAR
