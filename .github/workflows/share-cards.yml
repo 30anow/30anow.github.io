@@ -78,7 +78,18 @@ jobs:
     permissions:
       contents: write
     steps:
+      # main as it stands when this run starts, not when it was asked for
+      # (26 Dec 2026). By default checkout takes the commit the run was
+      # created on, and a run queued behind another (the concurrency group
+      # above) was created before that one pushed. So it built on the commit
+      # before, and its rebase conflicted on every page: all 38 runs that
+      # failed from 19 Oct to 19 Dec 2026 had been queued, and no queued run
+      # passed. Half were the refresh an import had asked for, so the events
+      # just imported waited for the next one. Naming the branch makes
+      # checkout fetch its tip.
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
       - uses: actions/setup-node@v4
         with:
           # The app repo's workflows run 22; Node 20 reached end of life on
@@ -122,4 +133,25 @@ jobs:
           # non-fast-forward, and the refresh was thrown away until the next
           # scheduled run. The deploy touches only the bundle, never the names
           # added above, so a rebase over it is clean. Both sides now retry.
-          for i in 1 2 3; do git pull --rebase origin main && git push && exit 0; sleep 15; done; exit 1
+          # Refreshes run one at a time, each from the tip (the checkout
+          # above), so only a push by hand can change these same pages while
+          # this runs. Until 26 Dec 2026 a conflict left the rebase half done,
+          # both retries failed inside it, and the run mailed a failure. Now
+          # the rebase is undone, the pages already on main stay, and the run
+          # ends green with a warning. This copy is not laid over them: it was
+          # built without that push, so it could drop a strip or an act from
+          # the two published.json records, or put back an older generator's
+          # pages. The next refresh rebuilds every page from the new tip.
+          # Anything else that stops a pull or a push still ends red.
+          for i in 1 2 3; do
+            if git pull --rebase origin main; then
+              git push && exit 0
+            elif [ -n "$(git ls-files --unmerged)" ]; then
+              git rebase --abort
+              echo "::warning::Another push changed the same pages while this run was building them. The site keeps that push, and the next refresh rebuilds every page."
+              exit 0
+            fi
+            git rebase --abort 2>/dev/null || true
+            sleep 15
+          done
+          exit 1

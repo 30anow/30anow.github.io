@@ -1979,6 +1979,29 @@ describe('the schedule', () => {
     assert.match(yml, /concurrency:\r?\n  group: share-cards\r?\n  cancel-in-progress: false/);
   });
 
+  it('starts a queued run from main as it is then, not from the commit it was asked for on', () => {
+    // 26 Dec 2026: checkout's default is the commit a run was created on, so
+    // a run queued behind another built on the commit before that one's push
+    // and conflicted on every page. All 38 failed runs since 19 Oct were
+    // queued ones. A full ref, so checkout fetches the branch's tip.
+    assert.match(yml, /\n {6}- uses: actions\/checkout@v4\r?\n {8}with:\r?\n {10}ref: \$\{\{ github\.ref \}\}\r?\n/);
+    assert.equal(yml.match(/uses: actions\/checkout@/g).length, 1);
+  });
+
+  it('undoes a conflicted rebase and leaves the newer pages, and ends red on anything else', () => {
+    const lf = yml.replace(/\r\n/g, '\n');
+    const loop = lf.slice(lf.indexOf('          for i in 1 2 3; do\n'));
+    const conflict = /elif \[ -n "\$\(git ls-files --unmerged\)" \]; then\n([\s\S]*?)\n {12}fi\n/.exec(loop)?.[1] ?? '';
+    // Undone first, said out loud, then green. Never forced over the push
+    // that won: this copy's published.json was read before it.
+    assert.match(conflict, /^ {14}git rebase --abort\n {14}echo "::warning::[^"\n]+"\n {14}exit 0$/);
+    assert.doesNotMatch(loop, /--force|-X |checkout --(?:ours|theirs)|reset --hard/);
+    // The other exits: a push that landed, or three tries and red.
+    assert.equal(loop.match(/exit 0/g).length, 2);
+    assert.match(loop, /if git pull --rebase origin main; then\n {14}git push && exit 0\n/);
+    assert.match(loop, /\n {12}git rebase --abort 2>\/dev\/null \|\| true\n {12}sleep 15\n {10}done\n {10}exit 1\n$/);
+  });
+
   it('also starts when the app repo’s import has written, and only for that', () => {
     // 18 Oct 2026: the 10:20 run fetched at 14:02:45, a minute and a half
     // into the 10:13 import GitHub had started at 14:01:15, before its
