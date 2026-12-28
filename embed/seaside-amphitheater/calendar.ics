@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:57556fed-ac8c-4f0c-88ad-90d17eb8e228@30anow.github.io
-DTSTAMP:20261228T174617Z
+DTSTAMP:20261228T205153Z
 DTSTART:20261230T220000Z
 DTEND:20261231T000000Z
 SUMMARY:Flow Tribe
@@ -26,7 +26,7 @@ URL:https://30anow.github.io/e/57556fed-ac8c-4f0c-88ad-90d17eb8e228?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:b5add073-ac65-4f20-b28c-5b8eb2b3ab48@30anow.github.io
-DTSTAMP:20261228T174617Z
+DTSTAMP:20261228T205153Z
 DTSTART:20261230T220000Z
 DTEND:20261231T000000Z
 SUMMARY:Sounds of Seaside
@@ -41,22 +41,23 @@ URL:https://30anow.github.io/e/b5add073-ac65-4f20-b28c-5b8eb2b3ab48?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:c4ef6f5c-139d-40fb-b211-a6dead8c533e@30anow.github.io
-DTSTAMP:20261228T174617Z
+DTSTAMP:20261228T205153Z
 DTSTART:20261231T220000Z
 DTEND:20270101T030000Z
 SUMMARY:Seaside New Year's Eve Celebration
 LOCATION:Seaside Amphitheater\, Seaside\, Santa Rosa Beach\, FL
-DESCRIPTION:Free\n\nRing in 2027 with Seaside at the annual Seaside New Yea
- r’s Eve Celebration on December 31 from 4 -9PM on the Amphitheatre lawn.
-  Featuring live music\, family-friendly activities\, and a spectacular fir
- eworks show over the Gulf\, the beloved event is free to attend and open t
- o all ages. Seaside’s…\n\nTimes\, the live map and the app: https://30
- anow.github.io/e/c4ef6f5c-139d-40fb-b211-a6dead8c533e
+DESCRIPTION:Join SEASIDE for the annual New Year’s Eve Celebration\, a co
+ mmunity holiday tradition featuring live music\, family-friendly activitie
+ s\, and a spectacular fireworks show over the Gulf. Monsters of Yacht is b
+ ack for the fourth year\, bringing yacht rock and festive fun to the Seasi
+ de Amphitheater. Enjoy arts & crafts\, face painting\, and balloons at the
+ …\n\nTimes\, the live map and the app: https://30anow.github.io/e/c4ef6f
+ 5c-139d-40fb-b211-a6dead8c533e
 URL:https://30anow.github.io/e/c4ef6f5c-139d-40fb-b211-a6dead8c533e?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:80db6472-467f-4ca7-9641-973033e3e807@30anow.github.io
-DTSTAMP:20261228T174617Z
+DTSTAMP:20261228T205153Z
 DTSTART:20270115T181500Z
 DTEND:20270115T230000Z
 SUMMARY:30A Songwriters Festival: Paul\, S.G. Goodman\, Dawes

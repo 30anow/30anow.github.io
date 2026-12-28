@@ -10,8 +10,23 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
+UID:6257248e-2229-4750-a393-e5882235b338@30anow.github.io
+DTSTAMP:20261228T205153Z
+DTSTART:20261228T230000Z
+DTEND:20261229T010000Z
+SUMMARY:Seth Meadows
+LOCATION:AJ's Grayton Beach\, 63 DeFuniak St\, Grayton Beach\, FL
+DESCRIPTION:Live music on stage at AJ’s Grayton Beach! The restaurant is 
+ open daily for the holiday week. See live entertainment lineup below.. AJ
+ ’s Grayton Beach is located on Defuniak Street in the heart of Grayton B
+ each\, Florida. Serving up lunch\, dinner\, cocktails and live entertainme
+ nt with plenty of parking.\n\nTimes\, the live map and the app: https://30
+ anow.github.io/e/6257248e-2229-4750-a393-e5882235b338
+URL:https://30anow.github.io/e/6257248e-2229-4750-a393-e5882235b338?s=cal
+END:VEVENT
+BEGIN:VEVENT
 UID:a6fd99ea-33be-48f2-b355-44457b708f01@30anow.github.io
-DTSTAMP:20261228T174617Z
+DTSTAMP:20261228T205153Z
 DTSTART:20261231T000000Z
 DTEND:20261231T020000Z
 SUMMARY:Dion Jones & The Neon Tears
@@ -26,71 +41,40 @@ DESCRIPTION:Dion Jones & The Neon Tears takes the main stage Wednesday nigh
 URL:https://30anow.github.io/e/a6fd99ea-33be-48f2-b355-44457b708f01?s=cal
 END:VEVENT
 BEGIN:VEVENT
-UID:47737225-4e76-47bf-8e59-6263fcd6f280@30anow.github.io
-DTSTAMP:20261228T174617Z
-DTSTART:20270101T000000Z
-DTEND:20270101T030000Z
-SUMMARY:Live Music
+UID:1038547c-05c3-4cd6-989f-ed77f4f6bdd1@30anow.github.io
+DTSTAMP:20261228T205153Z
+DTSTART:20270101T220000Z
+DTEND:20270102T000000Z
+SUMMARY:AJ's Grayton Beach New Year's Day Party
 LOCATION:AJ's Grayton Beach\, 63 DeFuniak St\, Grayton Beach\, FL
-DESCRIPTION:Live music on the main stage at AJ’s Grayton Beach! Wednesday
- s 6pm (live band) Thursdays Karaoke night 9pm Fridays/Saturdays 8pm (DJ an
- d live bands) Sundays 5pm (live band) Live entertainment daily/nightly. Fo
- llow AJ’s Grayton Beach on social for the lineup! AJ’s Grayton Beach i
- s located on Defuniak Street in the heart of Grayton Beach\, Florida.…\n
- \nTimes\, the live map and the app: https://30anow.github.io/e/47737225-4e
- 76-47bf-8e59-6263fcd6f280
-URL:https://30anow.github.io/e/47737225-4e76-47bf-8e59-6263fcd6f280?s=cal
-END:VEVENT
-BEGIN:VEVENT
-UID:0f522c2e-a2b2-46ef-befa-4f385a7ffbaa@30anow.github.io
-DTSTAMP:20261228T174617Z
-DTSTART:20270102T020000Z
-DTEND:20270102T040000Z
-SUMMARY:Live Music
-LOCATION:AJ's Grayton Beach\, 63 DeFuniak St\, Grayton Beach\, FL
-DESCRIPTION:Live music on the main stage at AJ’s Grayton Beach! Make plan
- s for the weekend with live DJ and bands on Friday/Saturday nights startin
- g at 8pm til late.. Wednesdays 6pm (live band) Thursdays Karaoke night 9pm
-  Fridays/Saturdays 8pm (DJ and live bands) Sundays 5pm (live band) Live en
- tertainment daily/nightly. Follow AJ’s Grayton Beach on social…\n\nTim
- es\, the live map and the app: https://30anow.github.io/e/0f522c2e-a2b2-46
- ef-befa-4f385a7ffbaa
-URL:https://30anow.github.io/e/0f522c2e-a2b2-46ef-befa-4f385a7ffbaa?s=cal
-END:VEVENT
-BEGIN:VEVENT
-UID:54426f57-ac0c-473a-89a5-ba3586efc6e6@30anow.github.io
-DTSTAMP:20261228T174617Z
-DTSTART:20270103T020000Z
-DTEND:20270103T040000Z
-SUMMARY:Live Music
-LOCATION:AJ's Grayton Beach\, 63 DeFuniak St\, Grayton Beach\, FL
-DESCRIPTION:Live music on the main stage at AJ’s Grayton Beach! Make plan
- s for the weekend with live DJ and bands on Friday/Saturday nights startin
- g at 8pm til late.. Wednesdays 6pm (live band) Thursdays Karaoke night 9pm
-  Fridays/Saturdays 8pm (DJ and live bands) Sundays 5pm (live band) Live en
- tertainment daily/nightly. Follow AJ’s Grayton Beach on social…\n\nTim
- es\, the live map and the app: https://30anow.github.io/e/54426f57-ac0c-47
- 3a-89a5-ba3586efc6e6
-URL:https://30anow.github.io/e/54426f57-ac0c-473a-89a5-ba3586efc6e6?s=cal
+DESCRIPTION:Celebrate the new year at AJ’s Grayton Beach with college foo
+ tball\, friends\, and live music all afternoon til late night! Bryan Bludw
+ orth 4:00pm DJ Charles 8:00pm Count the Years 9:00pm Cheers to 2027! AJ’
+ s Grayton Beach is located on Defuniak Street in the heart of Grayton Beac
+ h\, Florida. Serving up lunch\, dinner\, cocktails and live…\n\nTimes\, 
+ the live map and the app: https://30anow.github.io/e/1038547c-05c3-4cd6-98
+ 9f-ed77f4f6bdd1
+URL:https://30anow.github.io/e/1038547c-05c3-4cd6-989f-ed77f4f6bdd1?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:fa8dd14c-985f-45a8-b84c-39a8c3d86e22@30anow.github.io
-DTSTAMP:20261228T174617Z
+DTSTAMP:20261228T205153Z
 DTSTART:20270103T170000Z
 DTEND:20270104T020000Z
 SUMMARY:AJ's Grayton Beach Brunch & Live Music
 LOCATION:AJ's Grayton Beach\, 63 DeFuniak St\, Grayton Beach\, FL
-DESCRIPTION:AJ’s is the place to be to celebrate all things Sunday Funday
-  in Grayton Beach! Come for brunch\, stay for the music and dancing. Every
-  Sunday from 11AM – 3PM\, AJ’s brunch is not to be missed. Complete yo
- ur meal with a mimosa or go all in with their famous Build Your Own Bloody
-  Mary bar. Sundays at…\n\nTimes\, the live map and the app: https://30an
- ow.github.io/e/fa8dd14c-985f-45a8-b84c-39a8c3d86e22
+DESCRIPTION:AJ’s Grayton Beach serves up Sunday brunch with bottomless mi
+ mosas and live music in the courtyard! Every Sunday from 11:00am til 3:00p
+ m\, AJ’s brunch is a local tradition in Grayton Beach. Gather your frien
+ ds and make it a perfect Sunday at AJ’s! Don’t miss out on great food\
+ , drinks\, and entertainment all day and into…\n\nTimes\, the live map a
+ nd the app: https://30anow.github.io/e/fa8dd14c-985f-45a8-b84c-39a8c3d86e2
+ 2
 URL:https://30anow.github.io/e/fa8dd14c-985f-45a8-b84c-39a8c3d86e22?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:3bdc3fb0-4935-4f20-8946-07ca193caf05@30anow.github.io
-DTSTAMP:20261228T174617Z
+DTSTAMP:20261228T205153Z
 DTSTART:20270107T000000Z
 DTEND:20270107T020000Z
 SUMMARY:Dion Jones & The Neon Tears
@@ -105,24 +89,8 @@ DESCRIPTION:Dion Jones & The Neon Tears takes the main stage Wednesday nigh
 URL:https://30anow.github.io/e/3bdc3fb0-4935-4f20-8946-07ca193caf05?s=cal
 END:VEVENT
 BEGIN:VEVENT
-UID:34b68556-6551-4321-8994-cb147c4278f1@30anow.github.io
-DTSTAMP:20261228T174617Z
-DTSTART:20270108T000000Z
-DTEND:20270108T030000Z
-SUMMARY:Live Music
-LOCATION:AJ's Grayton Beach\, 63 DeFuniak St\, Grayton Beach\, FL
-DESCRIPTION:Live music on the main stage at AJ’s Grayton Beach! Wednesday
- s 6pm (live band) Thursdays Karaoke night 9pm Fridays/Saturdays 8pm (DJ an
- d live bands) Sundays 5pm (live band) Live entertainment daily/nightly. Fo
- llow AJ’s Grayton Beach on social for the lineup! AJ’s Grayton Beach i
- s located on Defuniak Street in the heart of Grayton Beach\, Florida.…\n
- \nTimes\, the live map and the app: https://30anow.github.io/e/34b68556-65
- 51-4321-8994-cb147c4278f1
-URL:https://30anow.github.io/e/34b68556-6551-4321-8994-cb147c4278f1?s=cal
-END:VEVENT
-BEGIN:VEVENT
 UID:3bb79740-e014-4a86-8a8e-cf90d472c74f@30anow.github.io
-DTSTAMP:20261228T174617Z
+DTSTAMP:20261228T205153Z
 DTSTART:20270108T030000Z
 DTEND:20270108T055900Z
 SUMMARY:Karaoke Night
@@ -132,55 +100,23 @@ DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/3b
 URL:https://30anow.github.io/e/3bb79740-e014-4a86-8a8e-cf90d472c74f?s=cal
 END:VEVENT
 BEGIN:VEVENT
-UID:0df94fe1-37eb-4bd1-84f4-5ce0c2c3af02@30anow.github.io
-DTSTAMP:20261228T174617Z
-DTSTART:20270109T020000Z
-DTEND:20270109T040000Z
-SUMMARY:Live Music
-LOCATION:AJ's Grayton Beach\, 63 DeFuniak St\, Grayton Beach\, FL
-DESCRIPTION:Live music on the main stage at AJ’s Grayton Beach! Make plan
- s for the weekend with live DJ and bands on Friday/Saturday nights startin
- g at 8pm til late.. Wednesdays 6pm (live band) Thursdays Karaoke night 9pm
-  Fridays/Saturdays 8pm (DJ and live bands) Sundays 5pm (live band) Live en
- tertainment daily/nightly. Follow AJ’s Grayton Beach on social…\n\nTim
- es\, the live map and the app: https://30anow.github.io/e/0df94fe1-37eb-4b
- d1-84f4-5ce0c2c3af02
-URL:https://30anow.github.io/e/0df94fe1-37eb-4bd1-84f4-5ce0c2c3af02?s=cal
-END:VEVENT
-BEGIN:VEVENT
-UID:e1b99d37-e920-4cf0-a4a3-e5f7ab78ecdd@30anow.github.io
-DTSTAMP:20261228T174617Z
-DTSTART:20270110T020000Z
-DTEND:20270110T040000Z
-SUMMARY:Live Music
-LOCATION:AJ's Grayton Beach\, 63 DeFuniak St\, Grayton Beach\, FL
-DESCRIPTION:Live music on the main stage at AJ’s Grayton Beach! Make plan
- s for the weekend with live DJ and bands on Friday/Saturday nights startin
- g at 8pm til late.. Wednesdays 6pm (live band) Thursdays Karaoke night 9pm
-  Fridays/Saturdays 8pm (DJ and live bands) Sundays 5pm (live band) Live en
- tertainment daily/nightly. Follow AJ’s Grayton Beach on social…\n\nTim
- es\, the live map and the app: https://30anow.github.io/e/e1b99d37-e920-4c
- f0-a4a3-e5f7ab78ecdd
-URL:https://30anow.github.io/e/e1b99d37-e920-4cf0-a4a3-e5f7ab78ecdd?s=cal
-END:VEVENT
-BEGIN:VEVENT
 UID:07326e96-2e6e-4b62-8326-3539aa0ba31f@30anow.github.io
-DTSTAMP:20261228T174617Z
+DTSTAMP:20261228T205153Z
 DTSTART:20270110T170000Z
-DTEND:20270111T020000Z
-SUMMARY:AJ's Grayton Beach Brunch & Live Music
+DTEND:20270110T210000Z
+SUMMARY:Grayton Beach Brunch & Live Music
 LOCATION:AJ's Grayton Beach\, 63 DeFuniak St\, Grayton Beach\, FL
-DESCRIPTION:AJ’s is the place to be to celebrate all things Sunday Funday
-  in Grayton Beach! Come for brunch\, stay for the music and dancing. Every
-  Sunday from 11AM – 3PM\, AJ’s brunch is not to be missed. Complete yo
- ur meal with a mimosa or go all in with their famous Build Your Own Bloody
-  Mary bar. Sundays at…\n\nTimes\, the live map and the app: https://30an
- ow.github.io/e/07326e96-2e6e-4b62-8326-3539aa0ba31f
+DESCRIPTION:AJ’s Grayton Beach serves up Sunday brunch with bottomless mi
+ mosas and live music in the courtyard! Every Sunday from 11:00am til 3:00p
+ m\, AJ’s brunch is a local tradition in Grayton Beach. Live music in the
+  courtyard at noon. Gather your friends and make it a perfect Sunday at AJ
+ ’s! Don’t miss out on great food\,…\n\nTimes\, the live map and the 
+ app: https://30anow.github.io/e/07326e96-2e6e-4b62-8326-3539aa0ba31f
 URL:https://30anow.github.io/e/07326e96-2e6e-4b62-8326-3539aa0ba31f?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:f993b46c-b691-4c58-89ca-fada99d1208e@30anow.github.io
-DTSTAMP:20261228T174617Z
+DTSTAMP:20261228T205153Z
 DTSTART:20270114T000000Z
 DTEND:20270114T020000Z
 SUMMARY:Dion Jones & The Neon Tears
@@ -195,24 +131,8 @@ DESCRIPTION:Dion Jones & The Neon Tears takes the main stage Wednesday nigh
 URL:https://30anow.github.io/e/f993b46c-b691-4c58-89ca-fada99d1208e?s=cal
 END:VEVENT
 BEGIN:VEVENT
-UID:86d1d66a-9c07-4f6a-bf43-fb51429f9304@30anow.github.io
-DTSTAMP:20261228T174617Z
-DTSTART:20270115T000000Z
-DTEND:20270115T030000Z
-SUMMARY:Live Music
-LOCATION:AJ's Grayton Beach\, 63 DeFuniak St\, Grayton Beach\, FL
-DESCRIPTION:Live music on the main stage at AJ’s Grayton Beach! Wednesday
- s 6pm (live band) Thursdays Karaoke night 9pm Fridays/Saturdays 8pm (DJ an
- d live bands) Sundays 5pm (live band) Live entertainment daily/nightly. Fo
- llow AJ’s Grayton Beach on social for the lineup! AJ’s Grayton Beach i
- s located on Defuniak Street in the heart of Grayton Beach\, Florida.…\n
- \nTimes\, the live map and the app: https://30anow.github.io/e/86d1d66a-9c
- 07-4f6a-bf43-fb51429f9304
-URL:https://30anow.github.io/e/86d1d66a-9c07-4f6a-bf43-fb51429f9304?s=cal
-END:VEVENT
-BEGIN:VEVENT
 UID:05f3af4e-aaa6-4d4f-84a4-df6f3505a400@30anow.github.io
-DTSTAMP:20261228T174617Z
+DTSTAMP:20261228T205153Z
 DTSTART:20270115T030000Z
 DTEND:20270115T055900Z
 SUMMARY:Karaoke Night
@@ -222,55 +142,23 @@ DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/05
 URL:https://30anow.github.io/e/05f3af4e-aaa6-4d4f-84a4-df6f3505a400?s=cal
 END:VEVENT
 BEGIN:VEVENT
-UID:744eb6db-652f-45f3-979b-a926032ec3d4@30anow.github.io
-DTSTAMP:20261228T174617Z
-DTSTART:20270116T020000Z
-DTEND:20270116T040000Z
-SUMMARY:Live Music
-LOCATION:AJ's Grayton Beach\, 63 DeFuniak St\, Grayton Beach\, FL
-DESCRIPTION:Live music on the main stage at AJ’s Grayton Beach! Make plan
- s for the weekend with live DJ and bands on Friday/Saturday nights startin
- g at 8pm til late.. Wednesdays 6pm (live band) Thursdays Karaoke night 9pm
-  Fridays/Saturdays 8pm (DJ and live bands) Sundays 5pm (live band) Live en
- tertainment daily/nightly. Follow AJ’s Grayton Beach on social…\n\nTim
- es\, the live map and the app: https://30anow.github.io/e/744eb6db-652f-45
- f3-979b-a926032ec3d4
-URL:https://30anow.github.io/e/744eb6db-652f-45f3-979b-a926032ec3d4?s=cal
-END:VEVENT
-BEGIN:VEVENT
-UID:7de80de2-4430-456b-ba4b-b0e73509083b@30anow.github.io
-DTSTAMP:20261228T174617Z
-DTSTART:20270117T020000Z
-DTEND:20270117T040000Z
-SUMMARY:Live Music
-LOCATION:AJ's Grayton Beach\, 63 DeFuniak St\, Grayton Beach\, FL
-DESCRIPTION:Live music on the main stage at AJ’s Grayton Beach! Make plan
- s for the weekend with live DJ and bands on Friday/Saturday nights startin
- g at 8pm til late.. Wednesdays 6pm (live band) Thursdays Karaoke night 9pm
-  Fridays/Saturdays 8pm (DJ and live bands) Sundays 5pm (live band) Live en
- tertainment daily/nightly. Follow AJ’s Grayton Beach on social…\n\nTim
- es\, the live map and the app: https://30anow.github.io/e/7de80de2-4430-45
- 6b-ba4b-b0e73509083b
-URL:https://30anow.github.io/e/7de80de2-4430-456b-ba4b-b0e73509083b?s=cal
-END:VEVENT
-BEGIN:VEVENT
 UID:aa19ba69-8f64-41bf-8a71-6746398ea27d@30anow.github.io
-DTSTAMP:20261228T174617Z
+DTSTAMP:20261228T205153Z
 DTSTART:20270117T170000Z
-DTEND:20270118T020000Z
-SUMMARY:AJ's Grayton Beach Brunch & Live Music
+DTEND:20270117T210000Z
+SUMMARY:Grayton Beach Brunch & Live Music
 LOCATION:AJ's Grayton Beach\, 63 DeFuniak St\, Grayton Beach\, FL
-DESCRIPTION:AJ’s is the place to be to celebrate all things Sunday Funday
-  in Grayton Beach! Come for brunch\, stay for the music and dancing. Every
-  Sunday from 11AM – 3PM\, AJ’s brunch is not to be missed. Complete yo
- ur meal with a mimosa or go all in with their famous Build Your Own Bloody
-  Mary bar. Sundays at…\n\nTimes\, the live map and the app: https://30an
- ow.github.io/e/aa19ba69-8f64-41bf-8a71-6746398ea27d
+DESCRIPTION:AJ’s Grayton Beach serves up Sunday brunch with bottomless mi
+ mosas and live music in the courtyard! Every Sunday from 11:00am til 3:00p
+ m\, AJ’s brunch is a local tradition in Grayton Beach. Live music in the
+  courtyard at noon. Gather your friends and make it a perfect Sunday at AJ
+ ’s! Don’t miss out on great food\,…\n\nTimes\, the live map and the 
+ app: https://30anow.github.io/e/aa19ba69-8f64-41bf-8a71-6746398ea27d
 URL:https://30anow.github.io/e/aa19ba69-8f64-41bf-8a71-6746398ea27d?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:905d5d79-2816-4c5b-ac75-98cfaf8d38c2@30anow.github.io
-DTSTAMP:20261228T174617Z
+DTSTAMP:20261228T205153Z
 DTSTART:20270121T000000Z
 DTEND:20270121T020000Z
 SUMMARY:Dion Jones & The Neon Tears
@@ -285,24 +173,8 @@ DESCRIPTION:Dion Jones & The Neon Tears takes the main stage Wednesday nigh
 URL:https://30anow.github.io/e/905d5d79-2816-4c5b-ac75-98cfaf8d38c2?s=cal
 END:VEVENT
 BEGIN:VEVENT
-UID:676af5aa-149d-47f3-b783-be0347102134@30anow.github.io
-DTSTAMP:20261228T174617Z
-DTSTART:20270122T000000Z
-DTEND:20270122T030000Z
-SUMMARY:Live Music
-LOCATION:AJ's Grayton Beach\, 63 DeFuniak St\, Grayton Beach\, FL
-DESCRIPTION:Live music on the main stage at AJ’s Grayton Beach! Wednesday
- s 6pm (live band) Thursdays Karaoke night 9pm Fridays/Saturdays 8pm (DJ an
- d live bands) Sundays 5pm (live band) Live entertainment daily/nightly. Fo
- llow AJ’s Grayton Beach on social for the lineup! AJ’s Grayton Beach i
- s located on Defuniak Street in the heart of Grayton Beach\, Florida.…\n
- \nTimes\, the live map and the app: https://30anow.github.io/e/676af5aa-14
- 9d-47f3-b783-be0347102134
-URL:https://30anow.github.io/e/676af5aa-149d-47f3-b783-be0347102134?s=cal
-END:VEVENT
-BEGIN:VEVENT
 UID:eb863614-961d-4945-a769-ac422ed8d81f@30anow.github.io
-DTSTAMP:20261228T174617Z
+DTSTAMP:20261228T205153Z
 DTSTART:20270122T030000Z
 DTEND:20270122T055900Z
 SUMMARY:Karaoke Night
@@ -312,50 +184,18 @@ DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/eb
 URL:https://30anow.github.io/e/eb863614-961d-4945-a769-ac422ed8d81f?s=cal
 END:VEVENT
 BEGIN:VEVENT
-UID:f4f04af9-08fa-45a7-8813-e6f7affc8765@30anow.github.io
-DTSTAMP:20261228T174617Z
-DTSTART:20270123T020000Z
-DTEND:20270123T040000Z
-SUMMARY:Live Music
-LOCATION:AJ's Grayton Beach\, 63 DeFuniak St\, Grayton Beach\, FL
-DESCRIPTION:Live music on the main stage at AJ’s Grayton Beach! Make plan
- s for the weekend with live DJ and bands on Friday/Saturday nights startin
- g at 8pm til late.. Wednesdays 6pm (live band) Thursdays Karaoke night 9pm
-  Fridays/Saturdays 8pm (DJ and live bands) Sundays 5pm (live band) Live en
- tertainment daily/nightly. Follow AJ’s Grayton Beach on social…\n\nTim
- es\, the live map and the app: https://30anow.github.io/e/f4f04af9-08fa-45
- a7-8813-e6f7affc8765
-URL:https://30anow.github.io/e/f4f04af9-08fa-45a7-8813-e6f7affc8765?s=cal
-END:VEVENT
-BEGIN:VEVENT
-UID:15f2355c-dfb2-4836-8588-d00b8eb28478@30anow.github.io
-DTSTAMP:20261228T174617Z
-DTSTART:20270124T020000Z
-DTEND:20270124T040000Z
-SUMMARY:Live Music
-LOCATION:AJ's Grayton Beach\, 63 DeFuniak St\, Grayton Beach\, FL
-DESCRIPTION:Live music on the main stage at AJ’s Grayton Beach! Make plan
- s for the weekend with live DJ and bands on Friday/Saturday nights startin
- g at 8pm til late.. Wednesdays 6pm (live band) Thursdays Karaoke night 9pm
-  Fridays/Saturdays 8pm (DJ and live bands) Sundays 5pm (live band) Live en
- tertainment daily/nightly. Follow AJ’s Grayton Beach on social…\n\nTim
- es\, the live map and the app: https://30anow.github.io/e/15f2355c-dfb2-48
- 36-8588-d00b8eb28478
-URL:https://30anow.github.io/e/15f2355c-dfb2-4836-8588-d00b8eb28478?s=cal
-END:VEVENT
-BEGIN:VEVENT
 UID:db672040-635e-4594-a5c4-a6b5b8c602af@30anow.github.io
-DTSTAMP:20261228T174617Z
+DTSTAMP:20261228T205153Z
 DTSTART:20270124T170000Z
-DTEND:20270125T020000Z
-SUMMARY:AJ's Grayton Beach Brunch & Live Music
+DTEND:20270124T210000Z
+SUMMARY:Grayton Beach Brunch & Live Music
 LOCATION:AJ's Grayton Beach\, 63 DeFuniak St\, Grayton Beach\, FL
-DESCRIPTION:AJ’s is the place to be to celebrate all things Sunday Funday
-  in Grayton Beach! Come for brunch\, stay for the music and dancing. Every
-  Sunday from 11AM – 3PM\, AJ’s brunch is not to be missed. Complete yo
- ur meal with a mimosa or go all in with their famous Build Your Own Bloody
-  Mary bar. Sundays at…\n\nTimes\, the live map and the app: https://30an
- ow.github.io/e/db672040-635e-4594-a5c4-a6b5b8c602af
+DESCRIPTION:AJ’s Grayton Beach serves up Sunday brunch with bottomless mi
+ mosas and live music in the courtyard! Every Sunday from 11:00am til 3:00p
+ m\, AJ’s brunch is a local tradition in Grayton Beach. Live music in the
+  courtyard at noon. Gather your friends and make it a perfect Sunday at AJ
+ ’s! Don’t miss out on great food\,…\n\nTimes\, the live map and the 
+ app: https://30anow.github.io/e/db672040-635e-4594-a5c4-a6b5b8c602af
 URL:https://30anow.github.io/e/db672040-635e-4594-a5c4-a6b5b8c602af?s=cal
 END:VEVENT
 END:VCALENDAR
