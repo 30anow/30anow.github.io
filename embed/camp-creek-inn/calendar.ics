@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//30A Now//Calendar feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Camp Creek Inn on 30A Now
+X-WR-CALDESC:Every event at Camp Creek Inn listed on 30A Now\, kept up to d
+ ate: https://30anow.github.io/venues/camp-creek-inn/
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:d09ec714-2a8a-4b7d-b80c-162d8cb91973@30anow.github.io
+DTSTAMP:20261228T174617Z
+DTSTART:20270116T153000Z
+DTEND:20270116T173000Z
+SUMMARY:30A Songwriters Festival: The Kennedys\, Dan\, Pete\, Fastball
+LOCATION:Camp Creek Inn\, WaterSound\, Santa Rosa Beach\, FL
+DESCRIPTION:The 30A Songwriters Festival will celebrate its 18th year with 
+ over 175 artists performing over the four-day MLK\, Jr. holiday weekend in
+  30+ venues ranging in capacities from 75 to 5\,000\, including six headli
+ ne performances at the main stage in Grand Boulevard’s Town Center in Mi
+ ramar Beach and a Friday afternoon headline performance at the Amphitheate
+ r in SEASIDE.…\n\nTimes\, the live map and the app: https://30anow.githu
+ b.io/e/d09ec714-2a8a-4b7d-b80c-162d8cb91973
+URL:https://30anow.github.io/e/d09ec714-2a8a-4b7d-b80c-162d8cb91973?s=cal
+END:VEVENT
+BEGIN:VEVENT
+UID:2b94462a-c77a-4202-8ef3-735ece38961a@30anow.github.io
+DTSTAMP:20261228T174617Z
+DTSTART:20270117T153000Z
+DTEND:20270117T174500Z
+SUMMARY:30A Songwriters Festival: Diane\, Tom\, Grayson\, Trisha Gene
+LOCATION:Camp Creek Inn\, WaterSound\, Santa Rosa Beach\, FL
+DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/2b
+ 94462a-c77a-4202-8ef3-735ece38961a
+URL:https://30anow.github.io/e/2b94462a-c77a-4202-8ef3-735ece38961a?s=cal
+END:VEVENT
+END:VCALENDAR
