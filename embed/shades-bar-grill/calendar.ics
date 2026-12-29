@@ -10,8 +10,8 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:c00b4ad9-3950-4b37-8f67-005eb3631c0e@30anow.github.io
-DTSTAMP:20261228T205422Z
+UID:a5ea5cc8-1151-4b5d-a15e-dc7025b4cbaf@30anow.github.io
+DTSTAMP:20261229T001215Z
 DTSTART:20270101T040000Z
 DTEND:20270101T070000Z
 SUMMARY:New Year's Eve Party with DJ 30A
@@ -20,12 +20,12 @@ DESCRIPTION:Ring in 2027 at the best party in town! Shades is hosting a cou
  ntdown to the new year\, and DJ 30A will join us for all the fun. Wear you
  r best New Year's Eve attire\, grab a cold beverage from the bar and groov
  e to the beat as we enter 2027!\n\nTimes\, the live map and the app: https
- ://30anow.github.io/e/c00b4ad9-3950-4b37-8f67-005eb3631c0e
-URL:https://30anow.github.io/e/c00b4ad9-3950-4b37-8f67-005eb3631c0e?s=cal
+ ://30anow.github.io/e/a5ea5cc8-1151-4b5d-a15e-dc7025b4cbaf
+URL:https://30anow.github.io/e/a5ea5cc8-1151-4b5d-a15e-dc7025b4cbaf?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:dc24c121-5830-4a1e-8f6c-724c8dd809ad@30anow.github.io
-DTSTAMP:20261228T205422Z
+DTSTAMP:20261229T001215Z
 DTSTART:20270102T040000Z
 DTEND:20270102T070000Z
 SUMMARY:New Year's Eve Party with DJ 30A
