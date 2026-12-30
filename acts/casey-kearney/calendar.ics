@@ -9,4 +9,50 @@ X-WR-CALDESC:Casey Kearney Band's shows on 30A\, as 30A Now lists them\, ke
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:4cee5a62-744f-4084-a3ac-31239c18c562@30anow.github.io
+DTSTAMP:20261230T174309Z
+DTSTART:20270106T000000Z
+DTEND:20270106T030000Z
+SUMMARY:Casey Kearney Band
+LOCATION:Red Fish Taco\, 2052 W County Hwy 30A\, Blue Mountain Beach\, FL
+DESCRIPTION:Catch Casey Kearney Band live from 6-9pm!\n\nTimes\, the live m
+ ap and the app: https://30anow.github.io/e/4cee5a62-744f-4084-a3ac-31239c1
+ 8c562
+URL:https://30anow.github.io/e/4cee5a62-744f-4084-a3ac-31239c18c562?s=cal
+END:VEVENT
+BEGIN:VEVENT
+UID:9da63494-1297-451e-a5db-fc08df45caf6@30anow.github.io
+DTSTAMP:20261230T174309Z
+DTSTART:20270113T000000Z
+DTEND:20270113T030000Z
+SUMMARY:Casey Kearney Band
+LOCATION:Red Fish Taco\, 2052 W County Hwy 30A\, Blue Mountain Beach\, FL
+DESCRIPTION:Catch Casey Kearney Band live from 6-9pm!\n\nTimes\, the live m
+ ap and the app: https://30anow.github.io/e/9da63494-1297-451e-a5db-fc08df4
+ 5caf6
+URL:https://30anow.github.io/e/9da63494-1297-451e-a5db-fc08df45caf6?s=cal
+END:VEVENT
+BEGIN:VEVENT
+UID:f113cca1-91d7-4208-911b-9afb64b9d705@30anow.github.io
+DTSTAMP:20261230T174309Z
+DTSTART:20270120T000000Z
+DTEND:20270120T030000Z
+SUMMARY:Casey Kearney Band
+LOCATION:Red Fish Taco\, 2052 W County Hwy 30A\, Blue Mountain Beach\, FL
+DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/f1
+ 13cca1-91d7-4208-911b-9afb64b9d705
+URL:https://30anow.github.io/e/f113cca1-91d7-4208-911b-9afb64b9d705?s=cal
+END:VEVENT
+BEGIN:VEVENT
+UID:3fdb6a92-dcbb-47d3-9edd-42d0cb25c156@30anow.github.io
+DTSTAMP:20261230T174309Z
+DTSTART:20270127T000000Z
+DTEND:20270127T030000Z
+SUMMARY:Casey Kearney Band
+LOCATION:Red Fish Taco\, 2052 W County Hwy 30A\, Blue Mountain Beach\, FL
+DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/3f
+ db6a92-dcbb-47d3-9edd-42d0cb25c156
+URL:https://30anow.github.io/e/3fdb6a92-dcbb-47d3-9edd-42d0cb25c156?s=cal
+END:VEVENT
 END:VCALENDAR

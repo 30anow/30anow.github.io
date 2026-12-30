@@ -9,4 +9,16 @@ X-WR-CALDESC:Cadillac Willy's shows on 30A\, as 30A Now lists them\, kept u
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:20942540-ad4f-427d-85cb-b87b37c67c8f@30anow.github.io
+DTSTAMP:20261230T174309Z
+DTSTART:20270109T000000Z
+DTEND:20270109T030000Z
+SUMMARY:Cadillac Willy
+LOCATION:Red Fish Taco\, 2052 W County Hwy 30A\, Blue Mountain Beach\, FL
+DESCRIPTION:Catch Cadillac Willy live from 6-9pm!\n\nTimes\, the live map a
+ nd the app: https://30anow.github.io/e/20942540-ad4f-427d-85cb-b87b37c67c8
+ f
+URL:https://30anow.github.io/e/20942540-ad4f-427d-85cb-b87b37c67c8f?s=cal
+END:VEVENT
 END:VCALENDAR
