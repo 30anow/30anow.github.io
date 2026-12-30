@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//30A Now//Calendar feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:The Alexander Building on 30A Now
+X-WR-CALDESC:Every event at The Alexander Building listed on 30A Now\, kept
+  up to date: https://30anow.github.io/venues/the-alexander-building/
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:bce52e23-9dba-426e-9d16-c92d5c3ca59c@30anow.github.io
+DTSTAMP:20261230T150624Z
+DTSTART:20270113T220000Z
+DTEND:20270114T000000Z
+SUMMARY:Ribbon Cutting for KFBMA Private Wealth Management and New Edge Adv
+ isors
+LOCATION:The Alexander Building\, Alys Beach\, Santa Rosa Beach\, FL
+DESCRIPTION:✂️ Join us Wednesday\, January 13\, at 4:00 p.m. for a ribb
+ on cutting celebrating the grand opening of the new Alys Beach office for 
+ KFBMA Private Wealth Management and New Edge Advisors!\nKFBMA offers priva
+ te wealth management\, retirement planning\, and investment strategies tai
+ lored to clients’ long-term goals. Come meet the team and celebrate this
+  exciting addition to our business community.\n📍 Th…\n\nTimes\, the l
+ ive map and the app: https://30anow.github.io/e/bce52e23-9dba-426e-9d16-c9
+ 2d5c3ca59c
+URL:https://30anow.github.io/e/bce52e23-9dba-426e-9d16-c92d5c3ca59c?s=cal
+END:VEVENT
+END:VCALENDAR
