@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:e1745ddb-54e9-4e14-b394-1527f8554b92@30anow.github.io
-DTSTAMP:20261231T125912Z
+DTSTAMP:20261231T151818Z
 DTSTART:20270108T220000Z
 DTEND:20270109T010000Z
 SUMMARY:Keylan Smith
@@ -19,5 +19,16 @@ LOCATION:The Shrimp Shack & Boardwalk Bar\, Seaside\, Santa Rosa Beach\, FL
 DESCRIPTION:Catch Keylan Smith live from 4-7pm!\n\nTimes\, the live map and
   the app: https://30anow.github.io/e/e1745ddb-54e9-4e14-b394-1527f8554b92
 URL:https://30anow.github.io/e/e1745ddb-54e9-4e14-b394-1527f8554b92?s=cal
+END:VEVENT
+BEGIN:VEVENT
+UID:20b5408f-01a0-4bac-a883-6b7f97606500@30anow.github.io
+DTSTAMP:20261231T151818Z
+DTSTART:20270129T220000Z
+DTEND:20270130T010000Z
+SUMMARY:Keylan Smith
+LOCATION:Pickle's Sandbar\, Seaside\, Santa Rosa Beach\, FL
+DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/20
+ b5408f-01a0-4bac-a883-6b7f97606500
+URL:https://30anow.github.io/e/20b5408f-01a0-4bac-a883-6b7f97606500?s=cal
 END:VEVENT
 END:VCALENDAR
