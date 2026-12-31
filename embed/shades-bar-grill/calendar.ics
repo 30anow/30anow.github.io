@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:a5ea5cc8-1151-4b5d-a15e-dc7025b4cbaf@30anow.github.io
-DTSTAMP:20261231T200709Z
+DTSTAMP:20261231T202330Z
 DTSTART:20270101T040000Z
 DTEND:20270101T070000Z
 SUMMARY:New Year's Eve Party with DJ 30A
@@ -22,16 +22,5 @@ DESCRIPTION:Ring in 2027 at the best party in town! Shades is hosting a cou
  e to the beat as we enter 2027!\n\nTimes\, the live map and the app: https
  ://30anow.github.io/e/a5ea5cc8-1151-4b5d-a15e-dc7025b4cbaf
 URL:https://30anow.github.io/e/a5ea5cc8-1151-4b5d-a15e-dc7025b4cbaf?s=cal
-END:VEVENT
-BEGIN:VEVENT
-UID:dc24c121-5830-4a1e-8f6c-724c8dd809ad@30anow.github.io
-DTSTAMP:20261231T200709Z
-DTSTART:20270102T040000Z
-DTEND:20270102T070000Z
-SUMMARY:New Year's Eve Party with DJ 30A
-LOCATION:Shades Bar & Grill\, Inlet Beach\, Santa Rosa Beach\, FL
-DESCRIPTION:Times\, the live map and the app: https://30anow.github.io/e/dc
- 24c121-5830-4a1e-8f6c-724c8dd809ad
-URL:https://30anow.github.io/e/dc24c121-5830-4a1e-8f6c-724c8dd809ad?s=cal
 END:VEVENT
 END:VCALENDAR
