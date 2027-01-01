@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:674e5662-298b-4575-8e58-52fe37a5a8cf@30anow.github.io
-DTSTAMP:20270101T002525Z
+DTSTAMP:20270101T013559Z
 DTSTART:20261231T230000Z
 DTEND:20270101T060000Z
 SUMMARY:New Year's Eve Dinner
@@ -27,23 +27,8 @@ DESCRIPTION:Thursday\, December 31 | 5 PM–Midnight | Havana Beach Bar & G
 URL:https://30anow.github.io/e/674e5662-298b-4575-8e58-52fe37a5a8cf?s=cal
 END:VEVENT
 BEGIN:VEVENT
-UID:c87b09eb-6067-4f09-9e8f-4dcd134d9435@30anow.github.io
-DTSTAMP:20270101T002525Z
-DTSTART:20261231T230000Z
-DTEND:20270101T010000Z
-SUMMARY:Michael Johnson
-LOCATION:Havana Beach Bar & Grill\, 63 Main St\, Rosemary Beach\, FL
-DESCRIPTION:Havana Beach Bar & Grill\, located in The Pearl at Rosemary Bea
- ch\, hosts live music Thursday thru Saturday from 5-7PM. Dine with some o
- f your favorite classics played live by Michael Johnson on the baby grand 
- piano in the main dining. Havana Beach Bar & Grill is inspired by Hemingwa
- y’s Cuba with all the nuances of…\n\nTimes\, the live map and the app:
-  https://30anow.github.io/e/c87b09eb-6067-4f09-9e8f-4dcd134d9435
-URL:https://30anow.github.io/e/c87b09eb-6067-4f09-9e8f-4dcd134d9435?s=cal
-END:VEVENT
-BEGIN:VEVENT
 UID:4ad55fbc-07e2-4330-9368-5baafc1071b1@30anow.github.io
-DTSTAMP:20270101T002525Z
+DTSTAMP:20270101T013559Z
 DTSTART:20270116T000000Z
 DTEND:20270116T043000Z
 SUMMARY:30A Songwriters Festival: Chrissi\, Pete\, Eliot\, Erin\, Elizabeth
@@ -59,7 +44,7 @@ URL:https://30anow.github.io/e/4ad55fbc-07e2-4330-9368-5baafc1071b1?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:ab5b19cd-da06-4a45-b5a8-41e68b24dbf1@30anow.github.io
-DTSTAMP:20270101T002525Z
+DTSTAMP:20270101T013559Z
 DTSTART:20270116T160000Z
 DTEND:20270117T044500Z
 SUMMARY:30A Songwriters Festival: Becky\, Reed\, Caroline\, Gina\, Tyler\, 
@@ -76,7 +61,7 @@ URL:https://30anow.github.io/e/ab5b19cd-da06-4a45-b5a8-41e68b24dbf1?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:b23f814f-f33d-49ed-a168-f7041395ed97@30anow.github.io
-DTSTAMP:20270101T002525Z
+DTSTAMP:20270101T013559Z
 DTSTART:20270117T160000Z
 DTEND:20270118T030000Z
 SUMMARY:30A Songwriters Festival: Martha's Trouble\, Mary\, Brian\, Kyle\, 
