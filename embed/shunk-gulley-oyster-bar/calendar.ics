@@ -10,25 +10,8 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:23d60485-c577-48fc-958f-f06e052fab59@30anow.github.io
-DTSTAMP:20261231T202330Z
-DTSTART:20261231T220000Z
-DTEND:20270101T000000Z
-SUMMARY:Toast to the Final Sunset of the Year at Shunk Gulley
-LOCATION:Shunk Gulley Oyster Bar\, 1875 S County Hwy 393\, Gulf Place\, FL
-DESCRIPTION:Celebrate the final sunset of 2026 with a special New Year’s 
- Eve toast at Shunk Gulley! Join us Thursday\, December 31\, from 4–6 PM 
- on the upper deck for a memorable evening overlooking the water.\nEnjoy a 
- complimentary glass of bubbles with the purchase of any entrée\, with one
-  complimentary glass per entrée. A non-alcoholic option will also be avai
- lable so everyone can join the celebration!\nMake t…\n\nTimes\, the live
-  map and the app: https://30anow.github.io/e/23d60485-c577-48fc-958f-f06e0
- 52fab59
-URL:https://30anow.github.io/e/23d60485-c577-48fc-958f-f06e052fab59?s=cal
-END:VEVENT
-BEGIN:VEVENT
 UID:57153f7c-c9c7-4392-9e8a-d5ce3a5b757e@30anow.github.io
-DTSTAMP:20261231T202330Z
+DTSTAMP:20270101T002525Z
 DTSTART:20270101T170000Z
 DTEND:20270101T200000Z
 SUMMARY:South Walton Fire District Polar Bear Plunge 2027
@@ -45,7 +28,7 @@ URL:https://30anow.github.io/e/57153f7c-c9c7-4392-9e8a-d5ce3a5b757e?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:1ee57c4d-e60e-4793-9747-5330b5c7e4f6@30anow.github.io
-DTSTAMP:20261231T202330Z
+DTSTAMP:20270101T002525Z
 DTSTART:20270101T220000Z
 DTEND:20270102T020000Z
 SUMMARY:Ronnie Presley
