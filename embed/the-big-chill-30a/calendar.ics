@@ -10,42 +10,8 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:1e33893e-a883-438d-9452-846444049337@30anow.github.io
-DTSTAMP:20270101T013559Z
-DTSTART:20261231T170000Z
-DTEND:20270101T040000Z
-SUMMARY:NYE Celebration! College Football and Beach Ball Drop!
-LOCATION:The Big Chill 30A\, 20 Hub Lane\, Watersound Beach\, FL
-DESCRIPTION:Join us as we ring in 2027 with a family friendly New Year’s 
- Eve Celebration!\nWe’ll have something for the everyone in the family th
- is year with college football bowl games on the Jumbotron\, an early NYE c
- ountdown & beach ball drop!\n*The Beach Ball Drop will occur on stage w/ D
- J Dan Davis during HALFTIME of the game that starts at 6:30pm!!  The exac
- t timing of the countdown & ball drop will depen…\n\nTimes\, the live ma
- p and the app: https://30anow.github.io/e/1e33893e-a883-438d-9452-84644404
- 9337
-URL:https://30anow.github.io/e/1e33893e-a883-438d-9452-846444049337?s=cal
-END:VEVENT
-BEGIN:VEVENT
-UID:bfa51388-a453-4f40-9b28-7df97836e662@30anow.github.io
-DTSTAMP:20270101T013559Z
-DTSTART:20270101T010000Z
-DTEND:20270101T040000Z
-SUMMARY:NFL on the Jumbotron
-LOCATION:The Big Chill 30A\, 20 Hub Lane\, Watersound Beach\, FL
-DESCRIPTION:)\n🏈 NFL Watch Party📅 Every Thursday | All Season Long\
- nThere’s no better place to catch every play than The Big Chill! Join u
- s every game day for wall-to-wall football action on our 25-foot Jumbotro
- n\, surrounded by multiple restaurants and bars serving up your game day f
- avorites.\n🍔 Game Day Bites from Multiple Eateries🍻 Full-Service Bar
- s 🎉 Fan-Friendly Atmosphere + Outdoor Viewing\nWhether you…\n\nTimes
- \, the live map and the app: https://30anow.github.io/e/bfa51388-a453-4f40
- -9b28-7df97836e662
-URL:https://30anow.github.io/e/bfa51388-a453-4f40-9b28-7df97836e662?s=cal
-END:VEVENT
-BEGIN:VEVENT
 UID:78eb3d63-3ce9-4743-b79a-76aa1649d3b9@30anow.github.io
-DTSTAMP:20270101T013559Z
+DTSTAMP:20270101T101835Z
 DTSTART:20270115T231500Z
 DTEND:20270116T040000Z
 SUMMARY:30A Songwriters Festival: Guthrie Family\, Dan\, Jaimee\, Chris\, D
@@ -62,7 +28,7 @@ URL:https://30anow.github.io/e/78eb3d63-3ce9-4743-b79a-76aa1649d3b9?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:058795b7-ab76-4b9e-9cb7-aa484b415807@30anow.github.io
-DTSTAMP:20270101T013559Z
+DTSTAMP:20270101T101835Z
 DTSTART:20270116T163000Z
 DTEND:20270117T040000Z
 SUMMARY:30A Songwriters Festival: Jaimee\, Kim\, Jeff\, Gretchen\, Mary\, E
@@ -79,7 +45,7 @@ URL:https://30anow.github.io/e/058795b7-ab76-4b9e-9cb7-aa484b415807?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:ff12d526-844a-47a1-b85d-bfc8eae0da09@30anow.github.io
-DTSTAMP:20270101T013559Z
+DTSTAMP:20270101T101835Z
 DTSTART:20270117T154500Z
 DTEND:20270118T041500Z
 SUMMARY:30A Songwriters Festival: Tanner Lee\, Reed\, Jeff\, Gina\, Chris\,
@@ -96,7 +62,7 @@ URL:https://30anow.github.io/e/ff12d526-844a-47a1-b85d-bfc8eae0da09?s=cal
 END:VEVENT
 BEGIN:VEVENT
 UID:8fd98c93-7946-40ae-aa2e-35228da12912@30anow.github.io
-DTSTAMP:20270101T013559Z
+DTSTAMP:20270101T101835Z
 DTSTART:20270118T170000Z
 DTEND:20270118T223000Z
 SUMMARY:30A Songwriters Festival: Larry\, Katie\, The Saunders Boys\, Carol

@@ -9,21 +9,4 @@ X-WR-CALDESC:Every event at North Beach Social listed on 30A Now\, kept up
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
-BEGIN:VEVENT
-UID:1f24ccd2-57bf-47e0-8de8-388ff50f4486@30anow.github.io
-DTSTAMP:20270101T013559Z
-DTSTART:20270101T000000Z
-DTEND:20270101T020000Z
-SUMMARY:Trivia Night
-LOCATION:North Beach Social\, 24200 Hwy 331 S\, Santa Rosa Beach\, FL
-DESCRIPTION:TRIVIA NIGHT!\nWe're excited to welcome Super Good Trivia to No
- rth Beach Social from 6–8 PM for an evening of trivia\, music\, and fun 
- prizes!\nCome test your knowledge with your team or solo as our host prese
- nts four rounds of questions from various genres\, plus bonus points for k
- nowing the musical artist playing in between! At the end of Round 4\, play
-  it safe or bet it all on a final question to se…\n\nTimes\, the live ma
- p and the app: https://30anow.github.io/e/1f24ccd2-57bf-47e0-8de8-388ff50f
- 4486
-URL:https://30anow.github.io/e/1f24ccd2-57bf-47e0-8de8-388ff50f4486?s=cal
-END:VEVENT
 END:VCALENDAR
